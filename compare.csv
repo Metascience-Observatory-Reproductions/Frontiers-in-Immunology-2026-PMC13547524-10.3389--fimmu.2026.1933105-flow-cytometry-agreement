@@ -1,0 +1,1055 @@
+panel,dot,variable,source,published,generated,diff
+S6A,1,x: group + jitter,default_rng(59) draw 0,-0.055385,-0.05538476417702583,-2.36e-07
+S6A,2,x: group + jitter,default_rng(59) draw 1,0.088128,0.08812807277343987,-7.28e-08
+S6A,3,x: group + jitter,default_rng(59) draw 2,0.105695,0.10569466448775833,3.36e-07
+S6A,4,x: group + jitter,default_rng(59) draw 3,-0.000892,-0.000892162888596531,1.63e-07
+S6A,5,x: group + jitter,default_rng(59) draw 4,-0.051516,-0.05151627038237234,2.70e-07
+S6A,6,x: group + jitter,default_rng(59) draw 5,-0.032498,-0.03249834614847591,3.46e-07
+S6A,7,x: group + jitter,default_rng(59) draw 6,-0.005211,-0.0052110679560399865,6.80e-08
+S6A,8,x: group + jitter,default_rng(59) draw 7,-0.059913,-0.05991265229870589,-3.48e-07
+S6A,9,x: group + jitter,default_rng(59) draw 8,0.119089,0.11908882782196167,1.72e-07
+S6A,10,x: group + jitter,default_rng(59) draw 9,0.013877,0.013877201033648293,-2.01e-07
+S6A,11,x: group + jitter,default_rng(59) draw 10,0.055872,0.055871596780502505,4.03e-07
+S6A,12,x: group + jitter,default_rng(59) draw 11,0.030252,0.030251581734806805,4.18e-07
+S6A,13,x: group + jitter,default_rng(59) draw 12,0.060622,0.06062200482241162,-4.82e-09
+S6A,14,x: group + jitter,default_rng(59) draw 13,0.002271,0.0022706065370705765,3.93e-07
+S6A,15,x: group + jitter,default_rng(59) draw 14,-0.037837,-0.037837323702561716,3.24e-07
+S6A,16,x: group + jitter,default_rng(59) draw 15,0.072476,0.0724759467473578,5.33e-08
+S6A,17,x: group + jitter,default_rng(59) draw 16,-0.028544,-0.02854388095559446,-1.19e-07
+S6A,18,x: group + jitter,default_rng(59) draw 17,-0.047689,-0.04768851197425963,-4.88e-07
+S6A,19,x: group + jitter,default_rng(59) draw 18,0.058885,0.058885398769383916,-3.99e-07
+S6A,20,x: group + jitter,default_rng(59) draw 19,-0.052740,-0.052739480694612983,-5.19e-07
+S6A,21,x: group + jitter,default_rng(59) draw 20,-0.060008,-0.060007765433183625,-2.35e-07
+S6A,22,x: group + jitter,default_rng(59) draw 21,0.086128,0.0861278603648601,1.40e-07
+S6A,23,x: group + jitter,default_rng(59) draw 22,0.030155,0.0301551313833123,-1.31e-07
+S6A,24,x: group + jitter,default_rng(59) draw 23,-0.023938,-0.023938403638094977,4.04e-07
+S6A,25,x: group + jitter,default_rng(59) draw 24,-0.029637,-0.02963650178766706,-4.98e-07
+S6A,26,x: group + jitter,default_rng(59) draw 25,-0.076149,-0.0761491672061374,1.67e-07
+S6A,27,x: group + jitter,default_rng(59) draw 26,0.062587,0.06258743547436411,-4.35e-07
+S6A,28,x: group + jitter,default_rng(59) draw 27,0.015570,0.015569802352817436,1.98e-07
+S6A,29,x: group + jitter,default_rng(59) draw 28,0.053133,0.053133210822670765,-2.11e-07
+S6A,30,x: group + jitter,default_rng(59) draw 29,0.069113,0.06911306922987748,-6.92e-08
+S6A,31,x: group + jitter,default_rng(59) draw 30,-0.028531,-0.02853102879370319,2.88e-08
+S6A,32,x: group + jitter,default_rng(59) draw 31,0.070434,0.07043384471645521,1.55e-07
+S6A,33,x: group + jitter,default_rng(59) draw 32,0.023154,0.02315401604228501,-1.60e-08
+S6A,34,x: group + jitter,default_rng(59) draw 33,0.030666,0.03066557116914817,4.29e-07
+S6A,35,x: group + jitter,default_rng(59) draw 34,-0.085805,-0.08580546623349994,4.66e-07
+S6A,36,x: group + jitter,default_rng(59) draw 35,0.037632,0.03763239139554155,-3.91e-07
+S6A,37,x: group + jitter,default_rng(59) draw 36,-0.016033,-0.016032812556702893,-1.87e-07
+S6A,38,x: group + jitter,default_rng(59) draw 37,-0.030591,-0.030590898341010534,-1.02e-07
+S6A,39,x: group + jitter,default_rng(59) draw 38,0.002590,0.002590251640062878,-2.52e-07
+S6A,40,x: group + jitter,default_rng(59) draw 39,-0.026455,-0.026454621475416724,-3.79e-07
+S6A,41,x: group + jitter,default_rng(59) draw 40,-0.017264,-0.017264334408922093,3.34e-07
+S6A,42,x: group + jitter,default_rng(59) draw 41,-0.042481,-0.04248140309892795,4.03e-07
+S6A,43,x: group + jitter,default_rng(59) draw 42,-0.035827,-0.035827296776781765,2.97e-07
+S6A,44,x: group + jitter,default_rng(59) draw 43,0.001240,0.0012402628648630239,-2.63e-07
+S6A,45,x: group + jitter,default_rng(59) draw 44,0.097939,0.097938668117061,3.32e-07
+S6A,46,x: group + jitter,default_rng(59) draw 45,-0.084995,-0.08499526447847294,2.64e-07
+S6A,47,x: group + jitter,default_rng(59) draw 46,-0.134103,-0.13410289525154925,-1.05e-07
+S6A,48,x: group + jitter,default_rng(59) draw 47,-0.008714,-0.008713876208937057,-1.24e-07
+S6A,49,x: group + jitter,default_rng(59) draw 48,0.047338,0.04733763243751818,3.68e-07
+S6A,50,x: group + jitter,default_rng(59) draw 49,-0.022525,-0.022525230757079028,2.31e-07
+S6A,51,x: group + jitter,default_rng(59) draw 50,-0.133028,-0.13302812139707523,1.21e-07
+S6A,52,x: group + jitter,default_rng(59) draw 51,-0.049584,-0.04958396668423641,-3.33e-08
+S6A,53,x: group + jitter,default_rng(59) draw 52,-0.049558,-0.049558132131210506,1.32e-07
+S6A,54,x: group + jitter,default_rng(59) draw 53,-0.104379,-0.10437892586713715,-7.41e-08
+S6A,55,x: group + jitter,default_rng(59) draw 54,0.036210,0.03621022541139956,-2.25e-07
+S6A,56,x: group + jitter,default_rng(59) draw 55,0.015764,0.015764246074071675,-2.46e-07
+S6A,57,x: group + jitter,default_rng(59) draw 56,-0.070504,-0.07050427481406375,2.75e-07
+S6A,58,x: group + jitter,default_rng(59) draw 57,0.036824,0.03682417365502008,-1.74e-07
+S6A,59,x: group + jitter,default_rng(59) draw 58,-0.031816,-0.03181623138358213,2.31e-07
+S6A,60,x: group + jitter,default_rng(59) draw 59,0.077955,0.07795466253802072,3.37e-07
+S6A,61,x: group + jitter,default_rng(59) draw 60,0.036077,0.03607712941240429,-1.29e-07
+S6A,62,x: group + jitter,default_rng(59) draw 61,0.100580,0.1005799032554392,9.67e-08
+S6A,63,x: group + jitter,default_rng(59) draw 62,-0.003701,-0.0037011252898870614,1.25e-07
+S6A,64,x: group + jitter,default_rng(59) draw 63,0.048129,0.04812904665146708,-4.67e-08
+S6A,65,x: group + jitter,default_rng(59) draw 64,-0.039384,-0.03938437968188953,3.80e-07
+S6A,66,x: group + jitter,default_rng(59) draw 65,-0.000675,-0.0006747400325060979,-2.60e-07
+S6A,67,x: group + jitter,default_rng(59) draw 66,0.033432,0.0334321129022228,-1.13e-07
+S6A,68,x: group + jitter,default_rng(59) draw 67,0.010356,0.01035552154864882,4.78e-07
+S6A,69,x: group + jitter,default_rng(59) draw 68,-0.000147,-0.00014765260777503626,6.53e-07
+S6A,70,x: group + jitter,default_rng(59) draw 69,0.017956,0.017955404225434353,5.96e-07
+S6A,71,x: group + jitter,default_rng(59) draw 70,-0.005896,-0.005895998880007729,-1.12e-09
+S6A,72,x: group + jitter,default_rng(59) draw 71,-0.044319,-0.04431958401027861,5.84e-07
+S6A,73,x: group + jitter,default_rng(59) draw 72,0.012672,0.012672119038218412,-1.19e-07
+S6A,74,x: group + jitter,default_rng(59) draw 73,-0.004077,-0.004077279174801133,2.79e-07
+S6A,75,x: group + jitter,default_rng(59) draw 74,0.010514,0.010513483003771284,5.17e-07
+S6A,76,x: group + jitter,default_rng(59) draw 75,-0.013012,-0.013012145317205487,1.45e-07
+S6A,77,x: group + jitter,default_rng(59) draw 76,0.025426,0.02542536462435018,6.35e-07
+S6A,78,x: group + jitter,default_rng(59) draw 77,-0.004161,-0.004161194568404018,1.95e-07
+S6A,79,x: group + jitter,default_rng(59) draw 78,-0.105280,-0.10528043465155915,4.35e-07
+S6A,80,x: group + jitter,default_rng(59) draw 79,0.034797,0.03479710620155675,-1.06e-07
+S6A,81,x: group + jitter,default_rng(59) draw 80,0.018221,0.018220776999936895,2.23e-07
+S6A,82,x: group + jitter,default_rng(59) draw 81,-0.040388,-0.0403882589086398,2.59e-07
+S6A,83,x: group + jitter,default_rng(59) draw 82,0.053005,0.05300439283862908,6.07e-07
+S6A,84,x: group + jitter,default_rng(59) draw 83,0.025080,0.02507941739781243,5.83e-07
+S6A,85,x: group + jitter,default_rng(59) draw 84,0.077779,0.07777909457142268,-9.46e-08
+S6A,86,x: group + jitter,default_rng(59) draw 85,0.041395,0.04139442363464907,5.76e-07
+S6A,87,x: group + jitter,default_rng(59) draw 86,0.036460,0.03645945087621259,5.49e-07
+S6A,88,x: group + jitter,default_rng(59) draw 87,0.073221,0.07322090772149988,9.23e-08
+S6A,89,x: group + jitter,default_rng(59) draw 88,-0.007083,-0.007083683934768119,6.84e-07
+S6A,90,x: group + jitter,default_rng(59) draw 89,-0.068130,-0.06813013641586177,1.36e-07
+S6A,91,x: group + jitter,default_rng(59) draw 90,0.005933,0.005932482944704535,5.17e-07
+S6A,92,x: group + jitter,default_rng(59) draw 91,0.071504,0.0715034226028775,5.77e-07
+S6A,93,x: group + jitter,default_rng(59) draw 92,0.026162,0.026161957412972378,4.26e-08
+S6A,94,x: group + jitter,default_rng(59) draw 93,0.011704,0.011703630850582987,3.69e-07
+S6A,95,x: group + jitter,default_rng(59) draw 94,-0.056780,-0.05678044634999325,4.46e-07
+S6A,96,x: group + jitter,default_rng(59) draw 95,-0.055072,-0.055072318411131665,3.18e-07
+S6A,97,x: group + jitter,default_rng(59) draw 96,-0.008964,-0.008963770427431909,-2.30e-07
+S6A,98,x: group + jitter,default_rng(59) draw 97,-0.042747,-0.04274760598937503,6.06e-07
+S6A,99,x: group + jitter,default_rng(59) draw 98,-0.007798,-0.007798344506354512,3.45e-07
+S6A,100,x: group + jitter,default_rng(59) draw 99,0.025871,0.025870273717473198,7.26e-07
+S6A,101,x: group + jitter,default_rng(59) draw 100,0.058398,0.05839765209948865,3.48e-07
+S6A,102,x: group + jitter,default_rng(59) draw 101,0.044073,0.04407217893713722,8.21e-07
+S6A,103,x: group + jitter,default_rng(59) draw 102,0.069902,0.0699018081222292,1.92e-07
+S6A,104,x: group + jitter,default_rng(59) draw 103,-0.050277,-0.05027694662663607,-5.34e-08
+S6A,105,x: group + jitter,default_rng(59) draw 104,-0.091577,-0.09157739183369915,3.92e-07
+S6A,106,x: group + jitter,default_rng(59) draw 105,-0.031344,-0.03134399603675842,-3.96e-09
+S6A,107,x: group + jitter,default_rng(59) draw 106,-0.081648,-0.08164862140257657,6.21e-07
+S6A,108,x: group + jitter,default_rng(59) draw 107,0.020006,0.020005753533280653,2.46e-07
+S6A,109,x: group + jitter,default_rng(59) draw 108,0.033566,0.03356527250241318,7.27e-07
+S6A,110,x: group + jitter,default_rng(59) draw 109,0.106455,0.10645507519405707,-7.52e-08
+S6A,111,x: group + jitter,default_rng(59) draw 110,-0.052153,-0.052153381283787756,3.81e-07
+S6A,112,x: group + jitter,default_rng(59) draw 111,-0.033033,-0.03303362406364303,6.24e-07
+S6A,113,x: group + jitter,default_rng(59) draw 112,-0.070834,-0.07083456153455132,5.62e-07
+S6A,114,x: group + jitter,default_rng(59) draw 113,-0.043922,-0.04392208056517285,8.06e-08
+S6A,115,x: group + jitter,default_rng(59) draw 114,0.039217,0.03921641392510189,5.86e-07
+S6A,116,x: group + jitter,default_rng(59) draw 115,-0.008463,-0.008463478863016597,4.79e-07
+S6A,117,x: group + jitter,default_rng(59) draw 116,0.018141,0.01814026208283476,7.38e-07
+S6A,118,x: group + jitter,default_rng(59) draw 117,-0.062211,-0.06221181169043574,8.12e-07
+S6A,119,x: group + jitter,default_rng(59) draw 118,-0.022129,-0.022129038050109226,3.81e-08
+S6A,120,x: group + jitter,default_rng(59) draw 119,-0.008264,-0.008264406155500857,4.06e-07
+S6A,121,x: group + jitter,default_rng(59) draw 120,-0.001919,-0.0019189589849563943,-4.10e-08
+S6A,122,x: group + jitter,default_rng(59) draw 121,0.013632,0.013631251868137689,7.48e-07
+S6A,123,x: group + jitter,default_rng(59) draw 122,0.046411,0.04641107382729979,-7.38e-08
+S6A,124,x: group + jitter,default_rng(59) draw 123,-0.039336,-0.03933602580795059,2.58e-08
+S6A,125,x: group + jitter,default_rng(59) draw 124,0.032608,0.032608044243969465,-4.42e-08
+S6A,126,x: group + jitter,default_rng(59) draw 125,-0.013538,-0.013538379500868794,3.80e-07
+S6A,127,x: group + jitter,default_rng(59) draw 126,0.049436,0.0494360473444631,-4.73e-08
+S6A,128,x: group + jitter,default_rng(59) draw 127,0.041940,0.0419393695842438,6.30e-07
+S6A,129,x: group + jitter,default_rng(59) draw 128,0.030311,0.030310966246127228,3.38e-08
+S6A,130,x: group + jitter,default_rng(59) draw 129,-0.022410,-0.022410174298021737,1.74e-07
+S6A,131,x: group + jitter,default_rng(59) draw 130,-0.066513,-0.0665129495744967,-5.04e-08
+S6A,132,x: group + jitter,default_rng(59) draw 131,0.039610,0.03960990739991449,9.26e-08
+S6A,133,x: group + jitter,default_rng(59) draw 132,0.040664,0.04066408906947979,-8.91e-08
+S6A,134,x: group + jitter,default_rng(59) draw 133,-0.002356,-0.0023560813893546873,8.14e-08
+S6A,135,x: group + jitter,default_rng(59) draw 134,-0.024839,-0.02483951717237211,5.17e-07
+S6A,136,x: group + jitter,default_rng(59) draw 135,0.008748,0.008748175513010648,-1.76e-07
+S6A,137,x: group + jitter,default_rng(59) draw 136,0.009142,0.009141708560602452,2.91e-07
+S6A,138,x: group + jitter,default_rng(59) draw 137,-0.083191,-0.083191468953633,4.69e-07
+S6A,139,x: group + jitter,default_rng(59) draw 138,-0.025688,-0.025687985907468687,-1.41e-08
+S6A,140,x: group + jitter,default_rng(59) draw 139,0.032117,0.03211660361241314,3.96e-07
+S6A,141,x: group + jitter,default_rng(59) draw 140,0.075359,0.07535913433316875,-1.34e-07
+S6A,142,x: group + jitter,default_rng(59) draw 141,0.058058,0.058058071508799915,-7.15e-08
+S6A,143,x: group + jitter,default_rng(59) draw 142,0.001824,0.00182358149495435,4.19e-07
+S6A,144,x: group + jitter,default_rng(59) draw 143,0.012398,0.01239788354579296,1.16e-07
+S6A,145,x: group + jitter,default_rng(59) draw 144,-0.008602,-0.008601923686652687,-7.63e-08
+S6A,146,x: group + jitter,default_rng(59) draw 145,-0.008129,-0.008128709574356062,-2.90e-07
+S6A,147,x: group + jitter,default_rng(59) draw 146,0.012414,0.01241419391241827,-1.94e-07
+S6A,148,x: group + jitter,default_rng(59) draw 147,-0.007918,-0.007918170198960529,1.70e-07
+S6A,149,x: group + jitter,default_rng(59) draw 148,0.000928,0.0009276668461284907,3.33e-07
+S6A,150,x: group + jitter,default_rng(59) draw 149,0.019868,0.01986766093079432,3.39e-07
+S6A,151,x: group + jitter,default_rng(59) draw 150,-0.055372,-0.05537177773538902,-2.22e-07
+S6A,152,x: group + jitter,default_rng(59) draw 151,-0.043782,-0.04378263128857767,6.31e-07
+S6A,153,x: group + jitter,default_rng(59) draw 152,0.042149,0.04214865877555133,3.41e-07
+S6A,154,x: group + jitter,default_rng(59) draw 153,-0.096229,-0.09622969539949917,6.95e-07
+S6A,155,x: group + jitter,default_rng(59) draw 154,-0.024301,-0.02430085886800164,-1.41e-07
+S6A,156,x: group + jitter,default_rng(59) draw 155,0.010114,0.010114202594154733,-2.03e-07
+S6A,157,x: group + jitter,default_rng(59) draw 156,-0.026467,-0.026467032640253376,3.26e-08
+S6A,158,x: group + jitter,default_rng(59) draw 157,-0.046885,-0.04688487452029869,-1.25e-07
+S6A,159,x: group + jitter,default_rng(59) draw 158,-0.171868,-0.17186806691254256,6.69e-08
+S6A,160,x: group + jitter,default_rng(59) draw 159,-0.028627,-0.028627468655905392,4.69e-07
+S6A,161,x: group + jitter,default_rng(59) draw 160,-0.042113,-0.042112994165754515,-5.83e-09
+S6A,162,x: group + jitter,default_rng(59) draw 161,-0.041787,-0.04178758523048335,5.85e-07
+S6A,163,x: group + jitter,default_rng(59) draw 162,-0.052217,-0.0522168964463814,-1.04e-07
+S6A,164,x: group + jitter,default_rng(59) draw 163,-0.055642,-0.05564211167673128,1.12e-07
+S6A,165,x: group + jitter,default_rng(59) draw 164,0.085218,0.08521802680717054,-2.68e-08
+S6A,166,x: group + jitter,default_rng(59) draw 165,0.030068,0.03006812294283042,-1.23e-07
+S6A,167,x: group + jitter,default_rng(59) draw 166,0.016812,0.01681151663476463,4.83e-07
+S6A,168,x: group + jitter,default_rng(59) draw 167,0.052204,0.0522039007086447,9.93e-08
+S6A,169,x: group + jitter,default_rng(59) draw 168,-0.025590,-0.025590700746196793,7.01e-07
+S6A,170,x: group + jitter,default_rng(59) draw 169,-0.023816,-0.0238164611543412,4.61e-07
+S6A,171,x: group + jitter,default_rng(59) draw 170,-0.032547,-0.032547804574158325,8.05e-07
+S6A,172,x: group + jitter,default_rng(59) draw 171,0.040146,0.04014551976505439,4.80e-07
+S6A,173,x: group + jitter,default_rng(59) draw 172,0.031677,0.03167647371232842,5.26e-07
+S6A,174,x: group + jitter,default_rng(59) draw 173,0.125827,0.12582675282988343,2.47e-07
+S6A,175,x: group + jitter,default_rng(59) draw 174,-0.030593,-0.030593129922523672,1.30e-07
+S6A,176,x: group + jitter,default_rng(59) draw 175,-0.146948,-0.14694826590583626,2.66e-07
+S6A,177,x: group + jitter,default_rng(59) draw 176,0.063065,0.06306457548082495,4.25e-07
+S6A,178,x: group + jitter,default_rng(59) draw 177,-0.049662,-0.049662679485709835,6.79e-07
+S6A,179,x: group + jitter,default_rng(59) draw 178,-0.022498,-0.02249858342873729,5.83e-07
+S6A,180,x: group + jitter,default_rng(59) draw 179,-0.111908,-0.11190804490051165,4.49e-08
+S6A,181,x: group + jitter,default_rng(59) draw 180,0.052004,0.0520038610390807,1.39e-07
+S6A,182,x: group + jitter,default_rng(59) draw 181,0.039511,0.03951037330689697,6.27e-07
+S6A,183,x: group + jitter,default_rng(59) draw 182,0.014676,0.014675707776343593,2.92e-07
+S6A,184,x: group + jitter,default_rng(59) draw 183,0.094317,0.09431644207220181,5.58e-07
+S6A,185,x: group + jitter,default_rng(59) draw 184,0.014382,0.01438164928668295,3.51e-07
+S6A,186,x: group + jitter,default_rng(59) draw 185,-0.036002,-0.03600254336646478,5.43e-07
+S6A,187,x: group + jitter,default_rng(59) draw 186,0.039059,0.03905898766532618,1.23e-08
+S6A,188,x: group + jitter,default_rng(59) draw 187,-0.039033,-0.03903297928329699,-2.07e-08
+S6A,189,x: group + jitter,default_rng(59) draw 188,0.058281,0.05828042796084457,5.72e-07
+S6A,190,x: group + jitter,default_rng(59) draw 189,0.078667,0.0786663409707793,6.59e-07
+S6A,191,x: group + jitter,default_rng(59) draw 190,0.005844,0.005843391373215397,6.09e-07
+S6A,192,x: group + jitter,default_rng(59) draw 191,-0.082725,-0.08272563646503721,6.36e-07
+S6A,193,x: group + jitter,default_rng(59) draw 192,-0.139143,-0.13914314965353286,1.50e-07
+S6A,194,x: group + jitter,default_rng(59) draw 193,0.063921,0.0639202564227055,7.44e-07
+S6A,195,x: group + jitter,default_rng(59) draw 194,0.026009,0.02600881272148877,1.87e-07
+S6A,196,x: group + jitter,default_rng(59) draw 195,0.025327,0.025326333960928926,6.66e-07
+S6A,197,x: group + jitter,default_rng(59) draw 196,-0.004339,-0.0043390640282353005,6.40e-08
+S6A,198,x: group + jitter,default_rng(59) draw 197,0.006361,0.0063607907831190295,2.09e-07
+S6A,199,x: group + jitter,default_rng(59) draw 198,-0.005472,-0.005472370447184066,3.70e-07
+S6A,200,x: group + jitter,default_rng(59) draw 199,-0.102276,-0.10227636941198691,3.69e-07
+S6A,201,x: group + jitter,default_rng(59) draw 200,-0.004771,-0.004771479448390123,4.79e-07
+S6A,202,x: group + jitter,default_rng(59) draw 201,0.003460,0.00345982090446566,1.79e-07
+S6A,203,x: group + jitter,default_rng(59) draw 202,-0.019111,-0.019111175895036057,1.76e-07
+S6A,204,x: group + jitter,default_rng(59) draw 203,-0.024314,-0.024314863328805673,8.63e-07
+S6A,205,x: group + jitter,default_rng(59) draw 204,0.023419,0.023418593913980035,4.06e-07
+S6A,206,x: group + jitter,default_rng(59) draw 205,-0.051074,-0.051074640519365305,6.41e-07
+S6A,207,x: group + jitter,default_rng(59) draw 206,-0.061764,-0.06176477195570121,7.72e-07
+S6A,208,x: group + jitter,default_rng(59) draw 207,-0.041085,-0.04108547567615078,4.76e-07
+S6A,209,x: group + jitter,default_rng(59) draw 208,0.036269,0.03626906136247586,-6.14e-08
+S6A,210,x: group + jitter,default_rng(59) draw 209,-0.069019,-0.06901924597400945,2.46e-07
+S6A,211,x: group + jitter,default_rng(59) draw 210,-0.001579,-0.0015793489088171964,3.49e-07
+S6A,212,x: group + jitter,default_rng(59) draw 211,-0.016011,-0.016011727552247237,7.28e-07
+S6A,213,x: group + jitter,default_rng(59) draw 212,0.087415,0.08741492552500088,7.45e-08
+S6A,214,x: group + jitter,default_rng(59) draw 213,0.075152,0.07515199298013531,7.02e-09
+S6A,215,x: group + jitter,default_rng(59) draw 214,0.014625,0.014624237502133047,7.62e-07
+S6A,216,x: group + jitter,default_rng(59) draw 215,0.105076,0.1050755719891791,4.28e-07
+S6A,217,x: group + jitter,default_rng(59) draw 216,0.023813,0.023813000688352876,-6.88e-10
+S6A,218,x: group + jitter,default_rng(59) draw 217,0.030483,0.030482711684373952,2.88e-07
+S6A,219,x: group + jitter,default_rng(59) draw 218,0.034295,0.03429486286263987,1.37e-07
+S6A,220,x: group + jitter,default_rng(59) draw 219,-0.023175,-0.023174683934442216,-3.16e-07
+S6A,221,x: group + jitter,default_rng(59) draw 220,0.035899,0.03589828262957831,7.17e-07
+S6A,222,x: group + jitter,default_rng(59) draw 221,0.032501,0.03250077434724264,2.26e-07
+S6A,223,x: group + jitter,default_rng(59) draw 222,-0.047884,-0.04788433973687989,3.40e-07
+S6A,224,x: group + jitter,default_rng(59) draw 223,-0.094534,-0.09453472209064928,7.22e-07
+S6A,225,x: group + jitter,default_rng(59) draw 224,0.094085,0.09408442705967804,5.73e-07
+S6A,226,x: group + jitter,default_rng(59) draw 225,-0.031723,-0.031722895754469085,-1.04e-07
+S6A,227,x: group + jitter,default_rng(59) draw 226,0.005622,0.005621817547098065,1.82e-07
+S6A,228,x: group + jitter,default_rng(59) draw 227,0.059423,0.05942268169740351,3.18e-07
+S6A,229,x: group + jitter,default_rng(59) draw 228,-0.066871,-0.06687142472276442,4.25e-07
+S6A,230,x: group + jitter,default_rng(59) draw 229,-0.097526,-0.09752607322458079,7.32e-08
+S6A,231,x: group + jitter,default_rng(59) draw 230,-0.094562,-0.09456223328341479,2.33e-07
+S6A,232,x: group + jitter,default_rng(59) draw 231,0.043012,0.04301163723361822,3.63e-07
+S6A,233,x: group + jitter,default_rng(59) draw 232,0.014987,0.01498692112834507,7.89e-08
+S6A,234,x: group + jitter,default_rng(59) draw 233,-0.019465,-0.019465198869613395,1.99e-07
+S6A,235,x: group + jitter,default_rng(59) draw 234,0.079529,0.07952879419299087,2.06e-07
+S6A,236,x: group + jitter,default_rng(59) draw 235,-0.079091,-0.07909151728929799,5.17e-07
+S6A,237,x: group + jitter,default_rng(59) draw 236,-0.102240,-0.10224066847851869,6.68e-07
+S6A,238,x: group + jitter,default_rng(59) draw 237,0.055391,0.05539088374928326,1.16e-07
+S6A,239,x: group + jitter,default_rng(59) draw 238,-0.067186,-0.06718611730281578,1.17e-07
+S6A,240,x: group + jitter,default_rng(59) draw 239,0.089260,0.08926019881306724,-1.99e-07
+S6A,241,x: group + jitter,default_rng(59) draw 240,-0.018766,-0.018766647944310287,6.48e-07
+S6A,242,x: group + jitter,default_rng(59) draw 241,0.014536,0.014535501154347293,4.99e-07
+S6A,243,x: group + jitter,default_rng(59) draw 242,-0.017166,-0.017165903341547353,-9.67e-08
+S6A,244,x: group + jitter,default_rng(59) draw 243,0.049413,0.04941270285690485,2.97e-07
+S6A,245,x: group + jitter,default_rng(59) draw 244,-0.034889,-0.0348894877288179,4.88e-07
+S6A,246,x: group + jitter,default_rng(59) draw 245,-0.036829,-0.036828976793152335,-2.32e-08
+S6A,247,x: group + jitter,default_rng(59) draw 246,0.100459,0.10045840893159945,5.91e-07
+S6A,248,x: group + jitter,default_rng(59) draw 247,0.057619,0.05761886341851776,1.37e-07
+S6A,249,x: group + jitter,default_rng(59) draw 248,0.036210,0.03620925586224256,7.44e-07
+S6A,250,x: group + jitter,default_rng(59) draw 249,0.003050,0.0030496283354974098,3.72e-07
+S6A,251,x: group + jitter,default_rng(59) draw 250,0.033819,0.033818948896989894,5.11e-08
+S6A,252,x: group + jitter,default_rng(59) draw 251,-0.007062,-0.007062317766486098,3.18e-07
+S6A,253,x: group + jitter,default_rng(59) draw 252,0.032548,0.03254756379004112,4.36e-07
+S6A,254,x: group + jitter,default_rng(59) draw 253,-0.031009,-0.03100899608624864,-3.91e-09
+S6A,255,x: group + jitter,default_rng(59) draw 254,0.072110,0.07210922768367012,7.72e-07
+S6A,256,x: group + jitter,default_rng(59) draw 255,0.010135,0.01013485382524372,1.46e-07
+S6A,257,x: group + jitter,default_rng(59) draw 256,-0.030651,-0.030651185295548618,1.85e-07
+S6A,258,x: group + jitter,default_rng(59) draw 257,-0.005146,-0.005146581223761876,5.81e-07
+S6A,259,x: group + jitter,default_rng(59) draw 258,0.007430,0.007429874712952475,1.25e-07
+S6A,260,x: group + jitter,default_rng(59) draw 259,0.028273,0.028272020860643707,9.79e-07
+S6A,261,x: group + jitter,default_rng(59) draw 260,0.050818,0.05081768183509041,3.18e-07
+S6A,262,x: group + jitter,default_rng(59) draw 261,-0.045254,-0.04525432245683544,3.22e-07
+S6A,263,x: group + jitter,default_rng(59) draw 262,0.019254,0.019253054539933374,9.45e-07
+S6A,264,x: group + jitter,default_rng(59) draw 263,-0.029650,-0.029650527356557543,5.27e-07
+S6A,265,x: group + jitter,default_rng(59) draw 264,0.044446,0.044445791401456276,2.09e-07
+S6A,266,x: group + jitter,default_rng(59) draw 265,0.022272,0.022271260925889953,7.39e-07
+S6A,267,x: group + jitter,default_rng(59) draw 266,-0.044929,-0.04492909739085262,9.74e-08
+S6A,268,x: group + jitter,default_rng(59) draw 267,-0.020738,-0.02073834138808958,3.41e-07
+S6A,269,x: group + jitter,default_rng(59) draw 268,-0.008470,-0.008470559726399691,5.60e-07
+S6A,270,x: group + jitter,default_rng(59) draw 269,0.019385,0.019384161945111576,8.38e-07
+S6A,271,x: group + jitter,default_rng(59) draw 270,-0.081619,-0.08161962019685629,6.20e-07
+S6A,272,x: group + jitter,default_rng(59) draw 271,-0.015358,-0.015358729247363768,7.29e-07
+S6A,273,x: group + jitter,default_rng(59) draw 272,-0.030005,-0.03000531246339912,3.12e-07
+S6A,274,x: group + jitter,default_rng(59) draw 273,0.020912,0.020911903620797298,9.64e-08
+S6A,275,x: group + jitter,default_rng(59) draw 274,-0.053643,-0.05364301315668217,1.32e-08
+S6A,276,x: group + jitter,default_rng(59) draw 275,0.003512,0.00351182806719577,1.72e-07
+S6A,277,x: group + jitter,default_rng(59) draw 276,-0.027157,-0.027157312853706296,3.13e-07
+S6A,278,x: group + jitter,default_rng(59) draw 277,0.019918,0.019918180730739945,-1.81e-07
+S6A,279,x: group + jitter,default_rng(59) draw 278,-0.013156,-0.013156387268434868,3.87e-07
+S6A,280,x: group + jitter,default_rng(59) draw 279,-0.018295,-0.01829503531928276,3.53e-08
+S6A,281,x: group + jitter,default_rng(59) draw 280,-0.007414,-0.007414739153118599,7.39e-07
+S6A,282,x: group + jitter,default_rng(59) draw 281,0.099325,0.09932447424143054,5.26e-07
+S6A,283,x: group + jitter,default_rng(59) draw 282,0.109068,0.10906790784188221,9.22e-08
+S6A,284,x: group + jitter,default_rng(59) draw 283,0.014083,0.014083069867951593,-6.99e-08
+S6A,285,x: group + jitter,default_rng(59) draw 284,0.022917,0.022916974856399205,2.51e-08
+S6A,286,x: group + jitter,default_rng(59) draw 285,-0.032253,-0.032253490866535874,4.91e-07
+S6A,287,x: group + jitter,default_rng(59) draw 286,0.121361,0.12136054706622569,4.53e-07
+S6A,288,x: group + jitter,default_rng(59) draw 287,-0.012071,-0.012071012554186486,1.26e-08
+S6A,289,x: group + jitter,default_rng(59) draw 288,-0.036493,-0.0364935469154134,5.47e-07
+S6A,290,x: group + jitter,default_rng(59) draw 289,-0.009856,-0.009856655217522166,6.55e-07
+S6A,291,x: group + jitter,default_rng(59) draw 290,-0.068289,-0.06828919656489385,1.97e-07
+S6A,292,x: group + jitter,default_rng(59) draw 291,-0.052575,-0.052575244393649294,2.44e-07
+S6A,293,x: group + jitter,default_rng(59) draw 292,0.056741,0.05674082532636008,1.75e-07
+S6A,294,x: group + jitter,default_rng(59) draw 293,0.032521,0.03252018736352465,8.13e-07
+S6A,295,x: group + jitter,default_rng(59) draw 294,-0.057108,-0.057108083460007925,8.35e-08
+S6A,296,x: group + jitter,default_rng(59) draw 295,0.078924,0.078923228726027,7.71e-07
+S6A,297,x: group + jitter,default_rng(59) draw 296,-0.019867,-0.01986736741019014,3.67e-07
+S6A,298,x: group + jitter,default_rng(59) draw 297,-0.000632,-0.0006327513117267853,7.51e-07
+S6A,299,x: group + jitter,default_rng(59) draw 298,0.035130,0.035129607825192456,3.92e-07
+S6A,300,x: group + jitter,default_rng(59) draw 299,-0.046110,-0.046110406228734656,4.06e-07
+S6A,301,x: group + jitter,default_rng(59) draw 300,0.001451,0.0014503264698319427,6.74e-07
+S6A,302,x: group + jitter,default_rng(59) draw 301,-0.001669,-0.0016688486856324361,-1.51e-07
+S6A,303,x: group + jitter,default_rng(59) draw 302,-0.079880,-0.07988065730258961,6.57e-07
+S6A,304,x: group + jitter,default_rng(59) draw 303,0.034322,0.03432148997611316,5.10e-07
+S6A,305,x: group + jitter,default_rng(59) draw 304,0.007783,0.007783053906664821,-5.39e-08
+S6A,306,x: group + jitter,default_rng(59) draw 305,-0.015065,-0.015065207326630529,2.07e-07
+S6A,307,x: group + jitter,default_rng(59) draw 306,0.026469,0.02646890846682874,9.15e-08
+S6A,308,x: group + jitter,default_rng(59) draw 307,-0.043192,-0.04319222516747027,2.25e-07
+S6A,309,x: group + jitter,default_rng(59) draw 308,-0.004429,-0.004428928482783898,-7.15e-08
+S6A,310,x: group + jitter,default_rng(59) draw 309,-0.041923,-0.0419232613013594,2.61e-07
+S6A,311,x: group + jitter,default_rng(59) draw 310,-0.005507,-0.005507096545219699,9.65e-08
+S6A,312,x: group + jitter,default_rng(59) draw 311,0.084370,0.0843701200341908,-1.20e-07
+S6A,313,x: group + jitter,default_rng(59) draw 312,0.059108,0.05910805064093965,-5.06e-08
+S6A,314,x: group + jitter,default_rng(59) draw 313,-0.046151,-0.046151062551191176,6.26e-08
+S6A,315,x: group + jitter,default_rng(59) draw 314,-0.099567,-0.09956774399006539,7.44e-07
+S6A,316,x: group + jitter,default_rng(59) draw 315,0.058769,0.05876864930530471,3.51e-07
+S6A,317,x: group + jitter,default_rng(59) draw 316,0.009686,0.00968532746434474,6.73e-07
+S6A,318,x: group + jitter,default_rng(59) draw 317,0.000312,0.000311711097837861,2.89e-07
+S6A,319,x: group + jitter,default_rng(59) draw 318,0.012405,0.0124043813528362,6.19e-07
+S6A,320,x: group + jitter,default_rng(59) draw 319,0.032558,0.03255754739909195,4.53e-07
+S6A,321,x: group + jitter,default_rng(59) draw 320,0.046813,0.04681228631181694,7.14e-07
+S6A,322,x: group + jitter,default_rng(59) draw 321,0.026796,0.026795404492424013,5.96e-07
+S6A,323,x: group + jitter,default_rng(59) draw 322,0.066574,0.06657395354147064,4.65e-08
+S6A,324,x: group + jitter,default_rng(59) draw 323,0.008126,0.00812551043140429,4.90e-07
+S6A,325,x: group + jitter,default_rng(59) draw 324,0.026835,0.02683428279577502,7.17e-07
+S6A,326,x: group + jitter,default_rng(59) draw 325,0.070044,0.07004360677877851,3.93e-07
+S6A,327,x: group + jitter,default_rng(59) draw 326,-0.024524,-0.024524226625991564,2.27e-07
+S6A,328,x: group + jitter,default_rng(59) draw 327,0.035481,0.03548091074822812,8.93e-08
+S6A,329,x: group + jitter,default_rng(59) draw 328,-0.005423,-0.005423750909223415,7.51e-07
+S6A,330,x: group + jitter,default_rng(59) draw 329,0.020276,0.020275326554800948,6.73e-07
+S6A,331,x: group + jitter,default_rng(59) draw 330,0.048665,0.04866442039640684,5.80e-07
+S6A,332,x: group + jitter,default_rng(59) draw 331,0.031475,0.03147414206989976,8.58e-07
+S6A,333,x: group + jitter,default_rng(59) draw 332,-0.067070,-0.06707028351512796,2.84e-07
+S6A,334,x: group + jitter,default_rng(59) draw 333,0.074389,0.07438871158455954,2.88e-07
+S6A,335,x: group + jitter,default_rng(59) draw 334,0.004206,0.0042054677149388825,5.32e-07
+S6A,336,x: group + jitter,default_rng(59) draw 335,-0.038397,-0.03839727851367365,2.79e-07
+S6A,337,x: group + jitter,default_rng(59) draw 336,0.008078,0.008077902918806718,9.71e-08
+S6A,338,x: group + jitter,default_rng(59) draw 337,-0.031544,-0.03154434987997554,3.50e-07
+S6A,339,x: group + jitter,default_rng(59) draw 338,0.117630,0.11762915085002726,8.49e-07
+S6A,340,x: group + jitter,default_rng(59) draw 339,-0.052206,-0.05220679740154497,7.97e-07
+S6A,341,x: group + jitter,default_rng(59) draw 340,0.009860,0.009859187568545579,8.12e-07
+S6A,342,x: group + jitter,default_rng(59) draw 341,-0.028026,-0.028026636432320284,6.36e-07
+S6A,343,x: group + jitter,default_rng(59) draw 342,0.018184,0.018182981466405557,1.02e-06
+S6A,344,x: group + jitter,default_rng(59) draw 343,-0.048264,-0.048264792680984936,7.93e-07
+S6A,345,x: group + jitter,default_rng(59) draw 344,0.061416,0.06141538928862157,6.11e-07
+S6A,346,x: group + jitter,default_rng(59) draw 345,0.005536,0.005535111430369559,8.89e-07
+S6A,347,x: group + jitter,default_rng(59) draw 346,-0.036839,-0.03683964497073692,6.45e-07
+S6A,348,x: group + jitter,default_rng(59) draw 347,0.102287,0.10228597817748904,1.02e-06
+S6A,349,x: group + jitter,default_rng(59) draw 348,-0.023744,-0.02374515481523256,1.15e-06
+S6A,350,x: group + jitter,default_rng(59) draw 349,0.013293,0.01329241040484996,5.90e-07
+S6A,351,x: group + jitter,default_rng(59) draw 350,-0.022242,-0.022242179716492574,1.80e-07
+S6A,352,x: group + jitter,default_rng(59) draw 351,0.056539,0.05653808237738587,9.18e-07
+S6A,353,x: group + jitter,default_rng(59) draw 352,0.005517,0.005516050346033968,9.50e-07
+S6A,354,x: group + jitter,default_rng(59) draw 353,-0.002722,-0.0027228570105234926,8.57e-07
+S6A,355,x: group + jitter,default_rng(59) draw 354,-0.070404,-0.07040485682724955,8.57e-07
+S6A,356,x: group + jitter,default_rng(59) draw 355,0.004457,0.004455981753091937,1.02e-06
+S6A,357,x: group + jitter,default_rng(59) draw 356,0.019787,0.019786140110359916,8.60e-07
+S6A,358,x: group + jitter,default_rng(59) draw 357,-0.097738,-0.09773855871958792,5.59e-07
+S6A,359,x: group + jitter,default_rng(59) draw 358,0.010295,0.01029431969965585,6.80e-07
+S6A,360,x: group + jitter,default_rng(59) draw 359,-0.019995,-0.019996205474831736,1.21e-06
+S6A,361,x: group + jitter,default_rng(59) draw 360,-0.035464,-0.03546499196532908,9.92e-07
+S6A,362,x: group + jitter,default_rng(59) draw 361,-0.037672,-0.0376729586865375,9.59e-07
+S6A,363,x: group + jitter,default_rng(59) draw 362,0.010587,0.010586014005992237,9.86e-07
+S6A,364,x: group + jitter,default_rng(59) draw 363,0.004706,0.004705512922098157,4.87e-07
+S6A,365,x: group + jitter,default_rng(59) draw 364,0.060889,0.06088812371432841,8.76e-07
+S6A,366,x: group + jitter,default_rng(59) draw 365,-0.022678,-0.022679189502218877,1.19e-06
+S6A,367,x: group + jitter,default_rng(59) draw 366,-0.049091,-0.04909225365181669,1.25e-06
+S6A,368,x: group + jitter,default_rng(59) draw 367,0.029349,0.029348420320293188,5.80e-07
+S6A,369,x: group + jitter,default_rng(59) draw 368,0.021351,0.021349872570571124,1.13e-06
+S6A,370,x: group + jitter,default_rng(59) draw 369,0.020993,0.0209927420506835,2.58e-07
+S6A,371,x: group + jitter,default_rng(59) draw 370,0.044423,0.044421845543235194,1.15e-06
+S6A,372,x: group + jitter,default_rng(59) draw 371,-0.018790,-0.018790809133354926,8.09e-07
+S6A,373,x: group + jitter,default_rng(59) draw 372,0.034938,0.0349370882113839,9.12e-07
+S6A,374,x: group + jitter,default_rng(59) draw 373,-0.013804,-0.01380430737442153,3.07e-07
+S6A,375,x: group + jitter,default_rng(59) draw 374,-0.035379,-0.03537906573902411,6.57e-08
+S6A,376,x: group + jitter,default_rng(59) draw 375,0.025943,0.025942146950438113,8.53e-07
+S6A,377,x: group + jitter,default_rng(59) draw 376,0.047450,0.047449228345368674,7.72e-07
+S6A,378,x: group + jitter,default_rng(59) draw 377,-0.000039,-3.992835955479441e-05,9.28e-07
+S6A,379,x: group + jitter,default_rng(59) draw 378,0.021093,0.021092099605727894,9.00e-07
+S6A,380,x: group + jitter,default_rng(59) draw 379,-0.026728,-0.02672808787336987,8.79e-08
+S6A,381,x: group + jitter,default_rng(59) draw 380,0.059778,0.059777483740774406,5.16e-07
+S6A,382,x: group + jitter,default_rng(59) draw 381,0.018226,0.018225602399983852,3.98e-07
+S6A,383,x: group + jitter,default_rng(59) draw 382,0.120982,0.12098107287849212,9.27e-07
+S6A,384,x: group + jitter,default_rng(59) draw 383,-0.008256,-0.008256518538542888,5.19e-07
+S6A,385,x: group + jitter,default_rng(59) draw 384,0.036833,0.03683219997522011,8.00e-07
+S6A,386,x: group + jitter,default_rng(59) draw 385,0.052244,0.05224376298800444,2.37e-07
+S6A,387,x: group + jitter,default_rng(59) draw 386,-0.043701,-0.04370176432588732,7.64e-07
+S6A,388,x: group + jitter,default_rng(59) draw 387,-0.053953,-0.05395356408117497,5.64e-07
+S6A,389,x: group + jitter,default_rng(59) draw 388,-0.087077,-0.08707755653805453,5.57e-07
+S6A,390,x: group + jitter,default_rng(59) draw 389,-0.054696,-0.05469657944298695,5.79e-07
+S6A,391,x: group + jitter,default_rng(59) draw 390,0.049725,0.04972447705680621,5.23e-07
+S6A,392,x: group + jitter,default_rng(59) draw 391,-0.002575,-0.0025752396042992634,2.40e-07
+S6A,393,x: group + jitter,default_rng(59) draw 392,0.036654,0.03665377102714059,2.29e-07
+S6A,394,x: group + jitter,default_rng(59) draw 393,0.048507,0.04850657218420895,4.28e-07
+S6A,395,x: group + jitter,default_rng(59) draw 394,0.113571,0.11357065811383137,3.42e-07
+S6A,396,x: group + jitter,default_rng(59) draw 395,0.026846,0.02684567351772233,3.26e-07
+S6A,397,x: group + jitter,default_rng(59) draw 396,0.093301,0.09330057209021457,4.28e-07
+S6A,398,x: group + jitter,default_rng(59) draw 397,-0.013468,-0.01346821524962712,2.15e-07
+S6A,399,x: group + jitter,default_rng(59) draw 398,0.020882,0.02088152640140986,4.74e-07
+S6A,400,x: group + jitter,default_rng(59) draw 399,0.012456,0.012454914330656304,1.09e-06
+S6A,401,x: group + jitter,default_rng(59) draw 400,0.005118,0.005116948603298724,1.05e-06
+S6A,402,x: group + jitter,default_rng(59) draw 401,-0.044056,-0.04405679128030691,7.91e-07
+S6A,403,x: group + jitter,default_rng(59) draw 402,0.025524,0.025523330989173375,6.69e-07
+S6A,404,x: group + jitter,default_rng(59) draw 403,-0.069273,-0.0692740671469735,1.07e-06
+S6A,405,x: group + jitter,default_rng(59) draw 404,0.036267,0.03626655879775627,4.41e-07
+S6A,406,x: group + jitter,default_rng(59) draw 405,-0.084929,-0.08492996730207661,9.67e-07
+S6A,407,x: group + jitter,default_rng(59) draw 406,0.051063,0.05106209996842745,9.00e-07
+S6A,408,x: group + jitter,default_rng(59) draw 407,-0.081618,-0.0816190753362774,1.08e-06
+S6A,409,x: group + jitter,default_rng(59) draw 408,-0.048112,-0.048113011306609034,1.01e-06
+S6A,410,x: group + jitter,default_rng(59) draw 409,-0.077298,-0.07729857692293583,5.77e-07
+S6A,411,x: group + jitter,default_rng(59) draw 410,0.007688,0.0076871582081345135,8.42e-07
+S6A,412,x: group + jitter,default_rng(59) draw 411,0.027424,0.027423475995490963,5.24e-07
+S6A,413,x: group + jitter,default_rng(59) draw 412,-0.089710,-0.08971053166867482,5.32e-07
+S6A,414,x: group + jitter,default_rng(59) draw 413,0.083571,0.08356983685817829,1.16e-06
+S6A,415,x: group + jitter,default_rng(59) draw 414,-0.019694,-0.01969498266280624,9.83e-07
+S6A,416,x: group + jitter,default_rng(59) draw 415,0.045774,0.04577274209740585,1.26e-06
+S6A,417,x: group + jitter,default_rng(59) draw 416,0.155041,0.1550402577766988,7.42e-07
+S6A,418,x: group + jitter,default_rng(59) draw 417,0.036301,0.03629971751748992,1.28e-06
+S6A,419,x: group + jitter,default_rng(59) draw 418,-0.069331,-0.06933219960689271,1.20e-06
+S6A,420,x: group + jitter,default_rng(59) draw 419,-0.001630,-0.0016306713975377807,6.71e-07
+S6A,421,x: group + jitter,default_rng(59) draw 420,0.056465,0.056463787685220784,1.21e-06
+S6A,422,x: group + jitter,default_rng(59) draw 421,0.000483,0.0004822763951291431,7.24e-07
+S6A,423,x: group + jitter,default_rng(59) draw 422,0.053737,0.05373556810048233,1.43e-06
+S6A,424,x: group + jitter,default_rng(59) draw 423,0.013842,0.013840841210666692,1.16e-06
+S6A,425,x: group + jitter,default_rng(59) draw 424,0.065972,0.06597087696519258,1.12e-06
+S6A,426,x: group + jitter,default_rng(59) draw 425,0.051203,0.0512015368234396,1.46e-06
+S6A,427,x: group + jitter,default_rng(59) draw 426,-0.072880,-0.07288109004183614,1.09e-06
+S6A,428,x: group + jitter,default_rng(59) draw 427,0.051028,0.05102737719178811,6.23e-07
+S6A,429,x: group + jitter,default_rng(59) draw 428,-0.024145,-0.02414564382293956,6.44e-07
+S6A,430,x: group + jitter,default_rng(59) draw 429,0.031988,0.03198735031510747,6.50e-07
+S6A,431,x: group + jitter,default_rng(59) draw 430,-0.043878,-0.04387912462043604,1.12e-06
+S6A,432,x: group + jitter,default_rng(59) draw 431,-0.092105,-0.09210571520953915,7.15e-07
+S6A,433,x: group + jitter,default_rng(59) draw 432,-0.038421,-0.03842167295968873,6.73e-07
+S6A,434,x: group + jitter,default_rng(59) draw 433,0.068468,0.06846707446545021,9.26e-07
+S6A,435,x: group + jitter,default_rng(59) draw 434,-0.080267,-0.08026857409182316,1.57e-06
+S6A,436,x: group + jitter,default_rng(59) draw 435,-0.127724,-0.12772534690758783,1.35e-06
+S6A,437,x: group + jitter,default_rng(59) draw 436,-0.046741,-0.04674170127876069,7.01e-07
+S6A,438,x: group + jitter,default_rng(59) draw 437,0.006227,0.006225705307372164,1.29e-06
+S6A,439,x: group + jitter,default_rng(59) draw 438,0.005402,0.00540104456922584,9.55e-07
+S6A,440,x: group + jitter,default_rng(59) draw 439,0.094725,0.09472338749773501,1.61e-06
+S6A,441,x: group + jitter,default_rng(59) draw 440,-0.014375,-0.01437626939995264,1.27e-06
+S6A,442,x: group + jitter,default_rng(59) draw 441,-0.019666,-0.0196670899885533,1.09e-06
+S6A,443,x: group + jitter,default_rng(59) draw 442,-0.034237,-0.03423803769878875,1.04e-06
+S6A,444,x: group + jitter,default_rng(59) draw 443,0.059853,0.05985141370166905,1.59e-06
+S6A,445,x: group + jitter,default_rng(59) draw 444,-0.069035,-0.0690362226729665,1.22e-06
+S6A,446,x: group + jitter,default_rng(59) draw 445,0.012558,0.01255717361743382,8.26e-07
+S6A,447,x: group + jitter,default_rng(59) draw 446,0.044764,0.04476261601018246,1.38e-06
+S6A,448,x: group + jitter,default_rng(59) draw 447,-0.013890,-0.013891293051684447,1.29e-06
+S6A,449,x: group + jitter,default_rng(59) draw 448,0.048258,0.04825627937108424,1.72e-06
+S6A,450,x: group + jitter,default_rng(59) draw 449,0.004543,0.00454205618875341,9.44e-07
+S6A,451,x: group + jitter,default_rng(59) draw 450,0.060874,0.06087267138284488,1.33e-06
+S6A,452,x: group + jitter,default_rng(59) draw 451,-0.025633,-0.025634255778037237,1.26e-06
+S6A,453,x: group + jitter,default_rng(59) draw 452,-0.072959,-0.07296013575722934,1.14e-06
+S6A,454,x: group + jitter,default_rng(59) draw 453,-0.010313,-0.010314058009670751,1.06e-06
+S6A,455,x: group + jitter,default_rng(59) draw 454,-0.024998,-0.02499939415188912,1.39e-06
+S6A,456,x: group + jitter,default_rng(59) draw 455,-0.019139,-0.01914041713229153,1.42e-06
+S6A,457,x: group + jitter,default_rng(59) draw 456,0.020103,0.020101709396906073,1.29e-06
+S6A,458,x: group + jitter,default_rng(59) draw 457,-0.094055,-0.09405627896044565,1.28e-06
+S6A,459,x: group + jitter,default_rng(59) draw 458,0.031312,0.03131035027304286,1.65e-06
+S6A,460,x: group + jitter,default_rng(59) draw 459,-0.023878,-0.023879056361469177,1.06e-06
+S6A,461,x: group + jitter,default_rng(59) draw 460,0.058365,0.0583638077216219,1.19e-06
+S6A,462,x: group + jitter,default_rng(59) draw 461,0.050232,0.05023085186839379,1.15e-06
+S6A,463,x: group + jitter,default_rng(59) draw 462,-0.020518,-0.020519213044402344,1.21e-06
+S6A,464,x: group + jitter,default_rng(59) draw 463,-0.009739,-0.009740644439997066,1.64e-06
+S6A,465,x: group + jitter,default_rng(59) draw 464,-0.002248,-0.002249144743299836,1.14e-06
+S6A,466,x: group + jitter,default_rng(59) draw 465,-0.006732,-0.006733643235935456,1.64e-06
+S6A,467,x: group + jitter,default_rng(59) draw 466,-0.056345,-0.05634673883389593,1.74e-06
+S6A,468,x: group + jitter,default_rng(59) draw 467,0.068496,0.06849456449967047,1.44e-06
+S6A,469,x: group + jitter,default_rng(59) draw 468,-0.063778,-0.06377898585698802,9.86e-07
+S6A,470,x: group + jitter,default_rng(59) draw 469,0.107244,0.10724235516814122,1.64e-06
+S6A,471,x: group + jitter,default_rng(59) draw 470,-0.076819,-0.07681978314568957,7.83e-07
+S6A,472,x: group + jitter,default_rng(59) draw 471,0.066252,0.06625041786180359,1.58e-06
+S6A,473,x: group + jitter,default_rng(59) draw 472,0.067002,0.06700109496213025,9.05e-07
+S6A,474,x: group + jitter,default_rng(59) draw 473,-0.005436,-0.00543722612260045,1.23e-06
+S6A,475,x: group + jitter,default_rng(59) draw 474,0.055131,0.055129443991124,1.56e-06
+S6A,476,x: group + jitter,default_rng(59) draw 475,-0.033162,-0.03316348012220336,1.48e-06
+S6A,477,x: group + jitter,default_rng(59) draw 476,-0.056591,-0.05659212023487266,1.12e-06
+S6A,478,x: group + jitter,default_rng(59) draw 477,0.037840,0.03783830011190716,1.70e-06
+S6A,479,x: group + jitter,default_rng(59) draw 478,-0.036306,-0.036307736810177176,1.74e-06
+S6A,480,x: group + jitter,default_rng(59) draw 479,-0.048495,-0.04849682982372101,1.83e-06
+S6A,481,x: group + jitter,default_rng(59) draw 480,-0.031027,-0.031028041819530675,1.04e-06
+S6A,482,x: group + jitter,default_rng(59) draw 481,0.105690,0.10568858196321702,1.42e-06
+S6A,483,x: group + jitter,default_rng(59) draw 482,0.034800,0.03479872647045788,1.27e-06
+S6A,484,x: group + jitter,default_rng(59) draw 483,-0.011603,-0.011603959743332974,9.60e-07
+S6A,485,x: group + jitter,default_rng(59) draw 484,0.035530,0.03552870315159889,1.30e-06
+S6A,486,x: group + jitter,default_rng(59) draw 485,-0.056103,-0.056104460906218685,1.46e-06
+S6A,487,x: group + jitter,default_rng(59) draw 486,-0.046809,-0.04681004013222431,1.04e-06
+S6A,488,x: group + jitter,default_rng(59) draw 487,0.003708,0.0037064634396009283,1.54e-06
+S6A,489,x: group + jitter,default_rng(59) draw 488,0.066052,0.06605051768135539,1.48e-06
+S6A,490,x: group + jitter,default_rng(59) draw 489,0.137421,0.13741957555849504,1.42e-06
+S6A,491,x: group + jitter,default_rng(59) draw 490,-0.096631,-0.0966327752467908,1.78e-06
+S6A,492,x: group + jitter,default_rng(59) draw 491,-0.015588,-0.015589092161242718,1.09e-06
+S6A,493,x: group + jitter,default_rng(59) draw 492,-0.041165,-0.04116645957693328,1.46e-06
+S6A,494,x: group + jitter,default_rng(59) draw 493,-0.077395,-0.07739613249553193,1.13e-06
+S6A,495,x: group + jitter,default_rng(59) draw 494,-0.005341,-0.005342560756082487,1.56e-06
+S6A,496,x: group + jitter,default_rng(59) draw 495,0.050633,0.05063200199912744,9.98e-07
+S6A,497,x: group + jitter,default_rng(59) draw 496,-0.030017,-0.03001809528463461,1.10e-06
+S6A,498,x: group + jitter,default_rng(59) draw 497,0.027801,0.0277992335137243,1.77e-06
+S6A,499,x: group + jitter,default_rng(59) draw 498,-0.073428,-0.07342962886361122,1.63e-06
+S6A,500,x: group + jitter,default_rng(59) draw 499,0.041356,0.04135441523185627,1.58e-06
+S6A,501,x: group + jitter,default_rng(59) draw 500,-0.108913,-0.10891465794415842,1.66e-06
+S6A,502,x: group + jitter,default_rng(59) draw 501,-0.044087,-0.04408832538861101,1.33e-06
+S6A,503,x: group + jitter,default_rng(59) draw 502,-0.018532,-0.01853364060594605,1.64e-06
+S6A,504,x: group + jitter,default_rng(59) draw 503,0.020886,0.020884954599215414,1.05e-06
+S6A,505,x: group + jitter,default_rng(59) draw 504,-0.092164,-0.0921657258545315,1.73e-06
+S6A,506,x: group + jitter,default_rng(59) draw 505,-0.013881,-0.013882284341368886,1.28e-06
+S6A,507,x: group + jitter,default_rng(59) draw 506,-0.067542,-0.06754340494854592,1.40e-06
+S6A,508,x: group + jitter,default_rng(59) draw 507,-0.028728,-0.02872941567811448,1.42e-06
+S6A,509,x: group + jitter,default_rng(59) draw 508,0.023367,0.023365081379481758,1.92e-06
+S6A,510,x: group + jitter,default_rng(59) draw 509,-0.028349,-0.028350615803835976,1.62e-06
+S6A,511,x: group + jitter,default_rng(59) draw 510,0.151433,0.15143186241452355,1.14e-06
+S6A,512,x: group + jitter,default_rng(59) draw 511,-0.051887,-0.05188886430587922,1.86e-06
+S6A,513,x: group + jitter,default_rng(59) draw 512,0.059158,0.059157041105740514,9.59e-07
+S6A,514,x: group + jitter,default_rng(59) draw 513,-0.029027,-0.02902884045275287,1.84e-06
+S6A,515,x: group + jitter,default_rng(59) draw 514,0.083877,0.0838753482010661,1.65e-06
+S6A,516,x: group + jitter,default_rng(59) draw 515,0.064469,0.0644676958064448,1.30e-06
+S6A,517,x: group + jitter,default_rng(59) draw 516,0.007545,0.007543385703563668,1.61e-06
+S6A,518,x: group + jitter,default_rng(59) draw 517,-0.055342,-0.05534312910354121,1.13e-06
+S6A,519,x: group + jitter,default_rng(59) draw 518,0.062701,0.06269903997165781,1.96e-06
+S6A,520,x: group + jitter,default_rng(59) draw 519,-0.092316,-0.09231776403731005,1.76e-06
+S6A,521,x: group + jitter,default_rng(59) draw 520,0.028262,0.028259911453461812,2.09e-06
+S6A,522,x: group + jitter,default_rng(59) draw 521,0.095446,0.09544406418069926,1.94e-06
+S6A,523,x: group + jitter,default_rng(59) draw 522,0.075305,0.0753028305755038,2.17e-06
+S6A,524,x: group + jitter,default_rng(59) draw 523,0.013271,0.013269725674569305,1.27e-06
+S6A,525,x: group + jitter,default_rng(59) draw 524,0.042606,0.042604749748044235,1.25e-06
+S6A,526,x: group + jitter,default_rng(59) draw 525,0.044432,0.04443071127034513,1.29e-06
+S6A,527,x: group + jitter,default_rng(59) draw 526,-0.008042,-0.00804390796953394,1.91e-06
+S6A,528,x: group + jitter,default_rng(59) draw 527,0.107955,0.1079531999895845,1.80e-06
+S6A,529,x: group + jitter,default_rng(59) draw 528,0.008448,0.008446773602524658,1.23e-06
+S6A,530,x: group + jitter,default_rng(59) draw 529,-0.111364,-0.1113656284234185,1.63e-06
+S6A,531,x: group + jitter,default_rng(59) draw 530,0.070692,0.07068991415556787,2.09e-06
+S6A,532,x: group + jitter,default_rng(59) draw 531,0.117496,0.1174939193960708,2.08e-06
+S6A,533,x: group + jitter,default_rng(59) draw 532,0.055209,0.055207615010712106,1.38e-06
+S6A,534,x: group + jitter,default_rng(59) draw 533,0.012877,0.012875299302339773,1.70e-06
+S6A,535,x: group + jitter,default_rng(59) draw 534,-0.037303,-0.03730464080131917,1.64e-06
+S6A,536,x: group + jitter,default_rng(59) draw 535,0.030147,0.0301448331111788,2.17e-06
+S6A,537,x: group + jitter,default_rng(59) draw 536,-0.044401,-0.04440310532346363,2.11e-06
+S6A,538,x: group + jitter,default_rng(59) draw 537,0.008379,0.008377580419195754,1.42e-06
+S6A,539,x: group + jitter,default_rng(59) draw 538,-0.004822,-0.0048238936694382836,1.89e-06
+S6A,540,x: group + jitter,default_rng(59) draw 539,-0.056322,-0.056323983088637314,1.98e-06
+S6A,541,x: group + jitter,default_rng(59) draw 540,-0.038736,-0.03873788218015798,1.88e-06
+S6A,542,x: group + jitter,default_rng(59) draw 541,-0.059007,-0.059008941531311546,1.94e-06
+S6A,543,x: group + jitter,default_rng(59) draw 542,-0.050011,-0.05001233297369347,1.33e-06
+S6A,544,x: group + jitter,default_rng(59) draw 543,-0.021177,-0.021178178150201565,1.18e-06
+S6A,545,x: group + jitter,default_rng(59) draw 544,-0.016277,-0.016278722232956434,1.72e-06
+S6A,546,x: group + jitter,default_rng(59) draw 545,-0.112542,-0.11254359344710495,1.59e-06
+S6A,547,x: group + jitter,default_rng(59) draw 546,0.001694,0.0016925753427255,1.42e-06
+S6A,548,x: group + jitter,default_rng(59) draw 547,0.000601,0.000598990047010274,2.01e-06
+S6A,549,x: group + jitter,default_rng(59) draw 548,-0.102071,-0.10207243200614763,1.43e-06
+S6A,550,x: group + jitter,default_rng(59) draw 549,-0.042957,-0.04295884650991005,1.85e-06
+S6A,551,x: group + jitter,default_rng(59) draw 550,-0.001278,-0.0012796111315059823,1.61e-06
+S6A,552,x: group + jitter,default_rng(59) draw 551,-0.028795,-0.028796154248586066,1.15e-06
+S6A,553,x: group + jitter,default_rng(59) draw 552,-0.017001,-0.017002656137661127,1.66e-06
+S6A,554,x: group + jitter,default_rng(59) draw 553,0.112342,0.11234062165482095,1.38e-06
+S6A,555,x: group + jitter,default_rng(59) draw 554,-0.022714,-0.02271582801614445,1.83e-06
+S6A,556,x: group + jitter,default_rng(59) draw 555,-0.079289,-0.0792904224349655,1.42e-06
+S6A,557,x: group + jitter,default_rng(59) draw 556,0.010069,0.010067355450420033,1.64e-06
+S6A,558,x: group + jitter,default_rng(59) draw 557,-0.072048,-0.07204936192465776,1.36e-06
+S6A,559,x: group + jitter,default_rng(59) draw 558,-0.013689,-0.01369079993695093,1.80e-06
+S6A,560,x: group + jitter,default_rng(59) draw 559,-0.008791,-0.008793167559565747,2.17e-06
+S6A,561,x: group + jitter,default_rng(59) draw 560,0.004488,0.004486375169899822,1.62e-06
+S6A,562,x: group + jitter,default_rng(59) draw 561,-0.108193,-0.1081948920636504,1.89e-06
+S6A,563,x: group + jitter,default_rng(59) draw 562,-0.024004,-0.024005578795189608,1.58e-06
+S6A,564,x: group + jitter,default_rng(59) draw 563,-0.071369,-0.07137069762181197,1.70e-06
+S6A,565,x: group + jitter,default_rng(59) draw 564,0.044017,0.044015069282035836,1.93e-06
+S6A,566,x: group + jitter,default_rng(59) draw 565,0.006428,0.00642587775795738,2.12e-06
+S6A,567,x: group + jitter,default_rng(59) draw 566,-0.018192,-0.01819405432294727,2.05e-06
+S6A,568,x: group + jitter,default_rng(59) draw 567,-0.065227,-0.065228495223152,1.50e-06
+S6A,569,x: group + jitter,default_rng(59) draw 568,-0.071651,-0.07165242670654967,1.43e-06
+S6A,570,x: group + jitter,default_rng(59) draw 569,0.057429,0.05742723802325604,1.76e-06
+S6A,571,x: group + jitter,default_rng(59) draw 570,-0.087766,-0.08776789377889588,1.89e-06
+S6A,572,x: group + jitter,default_rng(59) draw 571,-0.053869,-0.05387050431465881,1.50e-06
+S6A,573,x: group + jitter,default_rng(59) draw 572,-0.030015,-0.03001719286807529,2.19e-06
+S6A,574,x: group + jitter,default_rng(59) draw 573,0.002956,0.0029538792515183382,2.12e-06
+S6A,575,x: group + jitter,default_rng(59) draw 574,-0.079698,-0.07969938433963447,1.38e-06
+S6A,576,x: group + jitter,default_rng(59) draw 575,0.008486,0.00848374753865418,2.25e-06
+S6A,577,x: group + jitter,default_rng(59) draw 576,0.019995,0.019993476592018593,1.52e-06
+S6A,578,x: group + jitter,default_rng(59) draw 577,-0.089532,-0.08953359751218196,1.60e-06
+S6A,579,x: group + jitter,default_rng(59) draw 578,0.055774,0.05577168384519959,2.32e-06
+S6A,580,x: group + jitter,default_rng(59) draw 579,0.014580,0.014578370649572445,1.63e-06
+S6A,581,x: group + jitter,default_rng(59) draw 580,0.052210,0.05220809476104339,1.91e-06
+S6A,582,x: group + jitter,default_rng(59) draw 581,-0.082290,-0.08229146876158389,1.47e-06
+S6A,583,x: group + jitter,default_rng(59) draw 582,-0.021079,-0.021080646591949897,1.65e-06
+S6A,584,x: group + jitter,default_rng(59) draw 583,-0.070340,-0.07034216491863478,2.16e-06
+S6A,585,x: group + jitter,default_rng(59) draw 584,0.054837,0.05483512041125321,1.88e-06
+S6A,586,x: group + jitter,default_rng(59) draw 585,-0.084448,-0.08444966400024254,1.66e-06
+S6A,587,x: group + jitter,default_rng(59) draw 586,-0.004283,-0.004285018912825257,2.02e-06
+S6A,588,x: group + jitter,default_rng(59) draw 587,-0.060544,-0.060545951034258895,1.95e-06
+S6A,589,x: group + jitter,default_rng(59) draw 588,0.967901,0.9679014995915513,-5.00e-07
+S6A,590,x: group + jitter,default_rng(59) draw 589,0.996997,0.9969973133204231,-3.13e-07
+S6A,591,x: group + jitter,default_rng(59) draw 590,1.100779,1.1007794606260963,-4.61e-07
+S6A,592,x: group + jitter,default_rng(59) draw 591,0.914019,0.9140185188773503,4.81e-07
+S6A,593,x: group + jitter,default_rng(59) draw 592,0.991500,0.9914998616105848,1.38e-07
+S6A,594,x: group + jitter,default_rng(59) draw 593,1.023779,1.0237790442152934,-4.42e-08
+S6A,595,x: group + jitter,default_rng(59) draw 594,1.026629,1.0266286534222928,3.47e-07
+S6A,596,x: group + jitter,default_rng(59) draw 595,0.999028,0.9990284180773196,-4.18e-07
+S6A,597,x: group + jitter,default_rng(59) draw 596,1.008245,1.0082447486655977,2.51e-07
+S6A,598,x: group + jitter,default_rng(59) draw 597,0.931360,0.9313601269107992,-1.27e-07
+S6A,599,x: group + jitter,default_rng(59) draw 598,1.035613,1.0356130772359726,-7.72e-08
+S6A,600,x: group + jitter,default_rng(59) draw 599,0.977987,0.9779870280339594,-2.80e-08
+S6A,601,x: group + jitter,default_rng(59) draw 600,0.971986,0.9719861005721543,-1.01e-07
+S6A,602,x: group + jitter,default_rng(59) draw 601,0.926885,0.9268845174651786,4.83e-07
+S6A,603,x: group + jitter,default_rng(59) draw 602,1.041650,1.0416496425372441,3.57e-07
+S6A,604,x: group + jitter,default_rng(59) draw 603,1.021390,1.021389707208847,2.93e-07
+S6A,605,x: group + jitter,default_rng(59) draw 604,1.011194,1.0111939211340157,7.89e-08
+S6A,606,x: group + jitter,default_rng(59) draw 605,1.048704,1.0487034720002701,5.28e-07
+S6A,607,x: group + jitter,default_rng(59) draw 606,1.025792,1.0257923333418784,-3.33e-07
+S6A,608,x: group + jitter,default_rng(59) draw 607,1.044024,1.0440238663053143,1.34e-07
+S6A,609,x: group + jitter,default_rng(59) draw 608,1.000545,1.0005442909155233,7.09e-07
+S6A,610,x: group + jitter,default_rng(59) draw 609,0.900561,0.9005604041495884,5.96e-07
+S6A,611,x: group + jitter,default_rng(59) draw 610,1.018914,1.0189137488409492,2.51e-07
+S6A,612,x: group + jitter,default_rng(59) draw 611,0.978922,0.978921905017107,9.50e-08
+S6A,613,x: group + jitter,default_rng(59) draw 612,0.951895,0.9518948767445865,1.23e-07
+S6A,614,x: group + jitter,default_rng(59) draw 613,0.928969,0.9289683711344319,6.29e-07
+S6A,615,x: group + jitter,default_rng(59) draw 614,1.049533,1.0495330356381838,-3.56e-08
+S6A,616,x: group + jitter,default_rng(59) draw 615,0.959383,0.9593829061955972,9.38e-08
+S6A,617,x: group + jitter,default_rng(59) draw 616,1.096488,1.0964882291410718,-2.29e-07
+S6A,618,x: group + jitter,default_rng(59) draw 617,0.845327,0.8453266452649805,3.55e-07
+S6A,619,x: group + jitter,default_rng(59) draw 618,1.000429,1.000428745044066,2.55e-07
+S6A,620,x: group + jitter,default_rng(59) draw 619,0.961149,0.9611488352451029,1.65e-07
+S6A,621,x: group + jitter,default_rng(59) draw 620,0.880317,0.8803166759768524,3.24e-07
+S6A,622,x: group + jitter,default_rng(59) draw 621,0.996149,0.9961486842398763,3.16e-07
+S6A,623,x: group + jitter,default_rng(59) draw 622,0.955683,0.9556831044384193,-1.04e-07
+S6A,624,x: group + jitter,default_rng(59) draw 623,1.013706,1.0137060174881758,-1.75e-08
+S6A,625,x: group + jitter,default_rng(59) draw 624,1.011399,1.0113990613427417,-6.13e-08
+S6A,626,x: group + jitter,default_rng(59) draw 625,1.027023,1.027023206632523,-2.07e-07
+S6A,627,x: group + jitter,default_rng(59) draw 626,0.952555,0.9525555459785747,-5.46e-07
+S6A,628,x: group + jitter,default_rng(59) draw 627,0.988439,0.9884386253646859,3.75e-07
+S6A,629,x: group + jitter,default_rng(59) draw 628,1.048510,1.048510165160449,-1.65e-07
+S6A,630,x: group + jitter,default_rng(59) draw 629,1.097794,1.0977937780828069,2.22e-07
+S6A,631,x: group + jitter,default_rng(59) draw 630,1.017410,1.017410413013608,-4.13e-07
+S6A,632,x: group + jitter,default_rng(59) draw 631,0.967009,0.9670086029426328,3.97e-07
+S6A,633,x: group + jitter,default_rng(59) draw 632,0.915869,0.915868957008715,4.30e-08
+S6A,634,x: group + jitter,default_rng(59) draw 633,1.039317,1.039317388299068,-3.88e-07
+S6A,635,x: group + jitter,default_rng(59) draw 634,0.993498,0.9934980261960387,-2.62e-08
+S6A,636,x: group + jitter,default_rng(59) draw 635,0.972498,0.9724986274896417,-6.27e-07
+S6A,637,x: group + jitter,default_rng(59) draw 636,1.017591,1.017591495993553,-4.96e-07
+S6A,638,x: group + jitter,default_rng(59) draw 637,0.981104,0.9811044530289899,-4.53e-07
+S6A,639,x: group + jitter,default_rng(59) draw 638,1.022443,1.0224429254744247,7.45e-08
+S6A,640,x: group + jitter,default_rng(59) draw 639,0.937834,0.9378338160994133,1.84e-07
+S6A,641,x: group + jitter,default_rng(59) draw 640,1.007969,1.0079694419485579,-4.42e-07
+S6A,642,x: group + jitter,default_rng(59) draw 641,1.056403,1.0564028175997764,1.82e-07
+S6A,643,x: group + jitter,default_rng(59) draw 642,1.035171,1.035170846144795,1.54e-07
+S6A,644,x: group + jitter,default_rng(59) draw 643,0.971341,0.9713408034623294,1.97e-07
+S6A,645,x: group + jitter,default_rng(59) draw 644,1.054678,1.05467802116721,-2.12e-08
+S6A,646,x: group + jitter,default_rng(59) draw 645,1.048325,1.048324765545029,2.34e-07
+S6A,647,x: group + jitter,default_rng(59) draw 646,1.118034,1.1180342331166462,-2.33e-07
+S6A,648,x: group + jitter,default_rng(59) draw 647,1.028613,1.0286134032277097,-4.03e-07
+S6A,649,x: group + jitter,default_rng(59) draw 648,1.020474,1.020474001240193,-1.24e-09
+S6A,650,x: group + jitter,default_rng(59) draw 649,0.972067,0.9720672914911157,-2.91e-07
+S6A,651,x: group + jitter,default_rng(59) draw 650,0.922837,0.9228369741241661,2.59e-08
+S6A,652,x: group + jitter,default_rng(59) draw 651,0.929068,0.9290683264813134,-3.26e-07
+S6A,653,x: group + jitter,default_rng(59) draw 652,0.959859,0.9598596958598692,-6.96e-07
+S6A,654,x: group + jitter,default_rng(59) draw 653,0.973311,0.9733108677209851,1.32e-07
+S6A,655,x: group + jitter,default_rng(59) draw 654,0.919210,0.9192097404621036,2.60e-07
+S6A,656,x: group + jitter,default_rng(59) draw 655,0.932505,0.9325055137317823,-5.14e-07
+S6A,657,x: group + jitter,default_rng(59) draw 656,0.978526,0.9785262612632998,-2.61e-07
+S6A,658,x: group + jitter,default_rng(59) draw 657,1.018119,1.0181190898904204,-8.99e-08
+S6A,659,x: group + jitter,default_rng(59) draw 658,0.943073,0.9430738561610925,-8.56e-07
+S6A,660,x: group + jitter,default_rng(59) draw 659,1.006833,1.0068331816839884,-1.82e-07
+S6A,661,x: group + jitter,default_rng(59) draw 660,1.020934,1.02093435546885,-3.55e-07
+S6A,662,x: group + jitter,default_rng(59) draw 661,1.045351,1.0453509022137741,9.78e-08
+S6A,663,x: group + jitter,default_rng(59) draw 662,1.016883,1.0168835539743308,-5.54e-07
+S6A,664,x: group + jitter,default_rng(59) draw 663,1.037608,1.0376084481386347,-4.48e-07
+S6A,665,x: group + jitter,default_rng(59) draw 664,0.939924,0.9399238683052612,1.32e-07
+S6A,666,x: group + jitter,default_rng(59) draw 665,0.923956,0.9239558979738096,1.02e-07
+S6A,667,x: group + jitter,default_rng(59) draw 666,1.044704,1.0447039485263947,5.15e-08
+S6A,668,x: group + jitter,default_rng(59) draw 667,1.059470,1.0594701802247084,-1.80e-07
+S6A,669,x: group + jitter,default_rng(59) draw 668,1.047174,1.0471746357709315,-6.36e-07
+S6A,670,x: group + jitter,default_rng(59) draw 669,0.953408,0.9534079621533793,3.78e-08
+S6A,671,x: group + jitter,default_rng(59) draw 670,0.965276,0.9652766813079039,-6.81e-07
+S6A,672,x: group + jitter,default_rng(59) draw 671,0.943472,0.9434724538386915,-4.54e-07
+S6A,673,x: group + jitter,default_rng(59) draw 672,0.948094,0.9480939417060649,5.83e-08
+S6A,674,x: group + jitter,default_rng(59) draw 673,1.016327,1.0163274864368281,-4.86e-07
+S6A,675,x: group + jitter,default_rng(59) draw 674,1.067477,1.067477131521445,-1.32e-07
+S6A,676,x: group + jitter,default_rng(59) draw 675,1.119861,1.1198613296485462,-3.30e-07
+S6A,677,x: group + jitter,default_rng(59) draw 676,0.939141,0.9391417985240655,-7.99e-07
+S6A,678,x: group + jitter,default_rng(59) draw 677,1.031435,1.0314351532467698,-1.53e-07
+S6A,679,x: group + jitter,default_rng(59) draw 678,0.962308,0.9623086568994089,-6.57e-07
+S6A,680,x: group + jitter,default_rng(59) draw 679,1.038957,1.0389577790049036,-7.79e-07
+S6A,681,x: group + jitter,default_rng(59) draw 680,0.985404,0.985404495842536,-4.96e-07
+S6A,682,x: group + jitter,default_rng(59) draw 681,0.962980,0.962980578912132,-5.79e-07
+S6A,683,x: group + jitter,default_rng(59) draw 682,1.000172,1.0001721338816443,-1.34e-07
+S6A,684,x: group + jitter,default_rng(59) draw 683,0.932303,0.9323028955518569,1.04e-07
+S6A,685,x: group + jitter,default_rng(59) draw 684,0.986119,0.9861192757997946,-2.76e-07
+S6A,686,x: group + jitter,default_rng(59) draw 685,0.976175,0.9761758847911806,-8.85e-07
+S6A,687,x: group + jitter,default_rng(59) draw 686,1.018811,1.0188115799758122,-5.80e-07
+S6A,688,x: group + jitter,default_rng(59) draw 687,0.967138,0.9671379612347156,3.88e-08
+S6A,689,x: group + jitter,default_rng(59) draw 688,1.073847,1.0738476288688885,-6.29e-07
+S6A,690,x: group + jitter,default_rng(59) draw 689,0.937482,0.9374824808443708,-4.81e-07
+S6A,691,x: group + jitter,default_rng(59) draw 690,0.964318,0.9643180951134699,-9.51e-08
+S6A,692,x: group + jitter,default_rng(59) draw 691,1.003708,1.0037081958905214,-1.96e-07
+S6A,693,x: group + jitter,default_rng(59) draw 692,1.033868,1.0338689309906934,-9.31e-07
+S6A,694,x: group + jitter,default_rng(59) draw 693,0.939046,0.9390462634127809,-2.63e-07
+S6A,695,x: group + jitter,default_rng(59) draw 694,1.004823,1.0048238433410515,-8.43e-07
+S6A,696,x: group + jitter,default_rng(59) draw 695,1.017466,1.0174662454527643,-2.45e-07
+S6A,697,x: group + jitter,default_rng(59) draw 696,1.030168,1.0301682728934984,-2.73e-07
+S6A,698,x: group + jitter,default_rng(59) draw 697,0.937542,0.9375429288108562,-9.29e-07
+S6A,699,x: group + jitter,default_rng(59) draw 698,1.077160,1.0771604800450743,-4.80e-07
+S6A,700,x: group + jitter,default_rng(59) draw 699,0.949672,0.9496722742799235,-2.74e-07
+S5B,1,y: flow minus morphology,default_rng(47) draw 115,0.144857,0.14485650151000418,4.98e-07
+S5A,1,y: flow-derived non-blast fraction,default_rng(47) draw 115; Rj + difference,0.699831,0.6998305015100041,4.98e-07
+S5B,1,x: mean of the two,default_rng(47) draw 115; (Rj + flow) / 2,0.627403,0.6274022507550021,7.49e-07
+S5B,2,y: flow minus morphology,default_rng(47) draw 116,0.055192,0.05519171041851467,2.90e-07
+S5A,2,y: flow-derived non-blast fraction,default_rng(47) draw 116; Rj + difference,0.766240,0.7662397104185147,2.90e-07
+S5B,2,x: mean of the two,default_rng(47) draw 116; (Rj + flow) / 2,0.738644,0.7386438552092573,1.45e-07
+S5B,3,y: flow minus morphology,default_rng(47) draw 117,0.101223,0.10122328050961765,-2.81e-07
+S5A,3,y: flow-derived non-blast fraction,default_rng(47) draw 117; Rj + difference,0.324052,0.32405228050961765,-2.81e-07
+S5B,3,x: mean of the two,default_rng(47) draw 117; (Rj + flow) / 2,0.273441,0.27344064025480885,3.60e-07
+S5B,4,y: flow minus morphology,default_rng(47) draw 118,0.301533,0.3015327578820287,2.42e-07
+S5A,4,y: flow-derived non-blast fraction,default_rng(47) draw 118; Rj + difference,0.716104,0.7161037578820287,2.42e-07
+S5B,4,x: mean of the two,default_rng(47) draw 118; (Rj + flow) / 2,0.565337,0.5653373789410143,-3.79e-07
+S5B,5,y: flow minus morphology,default_rng(47) draw 119,-0.021296,-0.021296069698746534,6.97e-08
+S5A,5,y: flow-derived non-blast fraction,default_rng(47) draw 119; Rj + difference,0.523729,0.5237289303012534,6.97e-08
+S5B,5,x: mean of the two,default_rng(47) draw 119; (Rj + flow) / 2,0.534377,0.5343769651506267,3.48e-08
+S5B,6,y: flow minus morphology,default_rng(47) draw 120,0.036241,0.03624107850057612,-7.85e-08
+S5A,6,y: flow-derived non-blast fraction,default_rng(47) draw 120; Rj + difference,0.607498,0.6074980785005761,-7.85e-08
+S5B,6,x: mean of the two,default_rng(47) draw 120; (Rj + flow) / 2,0.589378,0.589377539250288,4.61e-07
+S5B,7,y: flow minus morphology,default_rng(47) draw 121,-0.152418,-0.1524175048539874,-4.95e-07
+S5A,7,y: flow-derived non-blast fraction,default_rng(47) draw 121; Rj + difference,0.135852,0.1358514951460126,5.05e-07
+S5B,7,x: mean of the two,default_rng(47) draw 121; (Rj + flow) / 2,0.212061,0.2120602475730063,7.52e-07
+S5B,8,y: flow minus morphology,default_rng(47) draw 122,-0.018380,-0.018380036480235562,3.65e-08
+S5A,8,y: flow-derived non-blast fraction,default_rng(47) draw 122; Rj + difference,0.704277,0.7042769635197644,3.65e-08
+S5B,8,x: mean of the two,default_rng(47) draw 122; (Rj + flow) / 2,0.713467,0.7134669817598822,1.82e-08
+S5B,9,y: flow minus morphology,default_rng(47) draw 123,0.059435,0.05943516322441847,-1.63e-07
+S5A,9,y: flow-derived non-blast fraction,default_rng(47) draw 123; Rj + difference,0.248013,0.24801316322441846,-1.63e-07
+S5B,9,x: mean of the two,default_rng(47) draw 123; (Rj + flow) / 2,0.218296,0.21829558161220924,4.18e-07
+S5B,10,y: flow minus morphology,default_rng(47) draw 124,0.004502,0.004501575941353808,4.24e-07
+S5A,10,y: flow-derived non-blast fraction,default_rng(47) draw 124; Rj + difference,0.588626,0.5886265759413538,-5.76e-07
+S5B,10,x: mean of the two,default_rng(47) draw 124; (Rj + flow) / 2,0.586376,0.5863757879706769,2.12e-07
+S5B,11,y: flow minus morphology,default_rng(47) draw 125,0.060744,0.06074339759629416,6.02e-07
+S5A,11,y: flow-derived non-blast fraction,default_rng(47) draw 125; Rj + difference,0.385554,0.3855543975962942,-3.98e-07
+S5B,11,x: mean of the two,default_rng(47) draw 125; (Rj + flow) / 2,0.355183,0.3551826987981471,3.01e-07
+S5B,12,y: flow minus morphology,default_rng(47) draw 126,-0.141973,-0.14197317082460076,1.71e-07
+S5A,12,y: flow-derived non-blast fraction,default_rng(47) draw 126; Rj + difference,0.456266,0.4562658291753992,1.71e-07
+S5B,12,x: mean of the two,default_rng(47) draw 126; (Rj + flow) / 2,0.527253,0.5272524145876996,5.85e-07
+S5B,13,y: flow minus morphology,default_rng(47) draw 127,-0.010717,-0.010717335274442519,3.35e-07
+S5A,13,y: flow-derived non-blast fraction,default_rng(47) draw 127; Rj + difference,0.589607,0.5896076647255575,-6.65e-07
+S5B,13,x: mean of the two,default_rng(47) draw 127; (Rj + flow) / 2,0.594966,0.5949663323627787,-3.32e-07
+S5B,14,y: flow minus morphology,default_rng(47) draw 128,0.027493,0.027492378286848695,6.22e-07
+S5A,14,y: flow-derived non-blast fraction,default_rng(47) draw 128; Rj + difference,0.536669,0.5366693782868487,-3.78e-07
+S5B,14,x: mean of the two,default_rng(47) draw 128; (Rj + flow) / 2,0.522923,0.5229231891434243,-1.89e-07
+S5B,15,y: flow minus morphology,default_rng(47) draw 129,0.028745,0.02874449627331843,5.04e-07
+S5A,15,y: flow-derived non-blast fraction,default_rng(47) draw 129; Rj + difference,0.184866,0.18486649627331844,-4.96e-07
+S5B,15,x: mean of the two,default_rng(47) draw 129; (Rj + flow) / 2,0.170494,0.17049424813665923,-2.48e-07
+S5B,16,y: flow minus morphology,default_rng(47) draw 130,0.222669,0.22266833127009733,6.69e-07
+S5A,16,y: flow-derived non-blast fraction,default_rng(47) draw 130; Rj + difference,0.975920,0.9759203312700974,-3.31e-07
+S5B,16,x: mean of the two,default_rng(47) draw 130; (Rj + flow) / 2,0.864586,0.8645861656350486,-1.66e-07
+S5B,17,y: flow minus morphology,default_rng(47) draw 131 (flow held at 0.01),-0.167741,-0.167741,0
+S5A,17,y: flow-derived non-blast fraction,default_rng(47) draw 131 (flow held at 0.01); Rj + difference,0.010000,0.01,0
+S5B,17,x: mean of the two,default_rng(47) draw 131 (flow held at 0.01); (Rj + flow) / 2,0.093871,0.09387050000000001,5.00e-07
+S5B,18,y: flow minus morphology,default_rng(47) draw 132,0.154048,0.15404797500637757,2.50e-08
+S5A,18,y: flow-derived non-blast fraction,default_rng(47) draw 132; Rj + difference,0.706139,0.7061389750063776,2.50e-08
+S5B,18,x: mean of the two,default_rng(47) draw 132; (Rj + flow) / 2,0.629115,0.6291149875031887,1.25e-08
+S5B,19,y: flow minus morphology,default_rng(47) draw 133,0.117456,0.11745601530605332,-1.53e-08
+S5A,19,y: flow-derived non-blast fraction,default_rng(47) draw 133; Rj + difference,0.420917,0.4209170153060533,-1.53e-08
+S5B,19,x: mean of the two,default_rng(47) draw 133; (Rj + flow) / 2,0.362189,0.36218900765302664,-7.65e-09
+S5B,20,y: flow minus morphology,default_rng(47) draw 134,-0.213782,-0.21378307062587387,1.07e-06
+S5A,20,y: flow-derived non-blast fraction,default_rng(47) draw 134; Rj + difference,0.440556,0.44055592937412613,7.06e-08
+S5B,20,x: mean of the two,default_rng(47) draw 134; (Rj + flow) / 2,0.547448,0.5474474646870631,5.35e-07
+S5B,21,y: flow minus morphology,default_rng(47) draw 135,-0.101779,-0.10177951975137203,5.20e-07
+S5A,21,y: flow-derived non-blast fraction,default_rng(47) draw 135; Rj + difference,0.224467,0.22446748024862798,-4.80e-07
+S5B,21,x: mean of the two,default_rng(47) draw 135; (Rj + flow) / 2,0.275357,0.275357240124314,-2.40e-07
+S5B,22,y: flow minus morphology,default_rng(47) draw 136,0.092783,0.09278220990119457,7.90e-07
+S5A,22,y: flow-derived non-blast fraction,default_rng(47) draw 136; Rj + difference,0.837322,0.8373232099011946,-1.21e-06
+S5B,22,x: mean of the two,default_rng(47) draw 136; (Rj + flow) / 2,0.790932,0.7909321049505973,-1.05e-07
+S5B,23,y: flow minus morphology,default_rng(47) draw 137,0.244079,0.24407870769257506,2.92e-07
+S5A,23,y: flow-derived non-blast fraction,default_rng(47) draw 137; Rj + difference,0.512493,0.512492707692575,2.92e-07
+S5B,23,x: mean of the two,default_rng(47) draw 137; (Rj + flow) / 2,0.390454,0.39045335384628754,6.46e-07
+S5B,24,y: flow minus morphology,default_rng(47) draw 138,-0.075524,-0.07552405616420721,5.62e-08
+S5A,24,y: flow-derived non-blast fraction,default_rng(47) draw 138; Rj + difference,0.648676,0.6486759438357927,5.62e-08
+S5B,24,x: mean of the two,default_rng(47) draw 138; (Rj + flow) / 2,0.686439,0.6864379719178964,1.03e-06
+S5B,25,y: flow minus morphology,default_rng(47) draw 139,-0.002423,-0.002423854476663545,8.54e-07
+S5A,25,y: flow-derived non-blast fraction,default_rng(47) draw 139; Rj + difference,0.316631,0.31663114552333643,-1.46e-07
+S5B,25,x: mean of the two,default_rng(47) draw 139; (Rj + flow) / 2,0.317844,0.31784307276166823,9.27e-07
+S5B,26,y: flow minus morphology,default_rng(47) draw 140,0.044044,0.044043776997500395,2.23e-07
+S5A,26,y: flow-derived non-blast fraction,default_rng(47) draw 140; Rj + difference,0.733270,0.7332707769975004,-7.77e-07
+S5B,26,x: mean of the two,default_rng(47) draw 140; (Rj + flow) / 2,0.711249,0.7112488884987502,1.12e-07
+S5B,27,y: flow minus morphology,default_rng(47) draw 141,-0.116159,-0.1161591339725011,1.34e-07
+S5A,27,y: flow-derived non-blast fraction,default_rng(47) draw 141; Rj + difference,0.332282,0.3322828660274989,-8.66e-07
+S5B,27,x: mean of the two,default_rng(47) draw 141; (Rj + flow) / 2,0.390362,0.39036243301374945,-4.33e-07
+S5B,28,y: flow minus morphology,default_rng(47) draw 142,0.077721,0.07772032957664915,6.70e-07
+S5A,28,y: flow-derived non-blast fraction,default_rng(47) draw 142; Rj + difference,0.472843,0.47284332957664915,-3.30e-07
+S5B,28,x: mean of the two,default_rng(47) draw 142; (Rj + flow) / 2,0.433984,0.43398316478832455,8.35e-07
+S5B,29,y: flow minus morphology,default_rng(47) draw 143,0.212992,0.212991765020194,2.35e-07
+S5A,29,y: flow-derived non-blast fraction,default_rng(47) draw 143; Rj + difference,0.598184,0.598183765020194,2.35e-07
+S5B,29,x: mean of the two,default_rng(47) draw 143; (Rj + flow) / 2,0.491688,0.491687882510097,1.17e-07
+S5B,30,y: flow minus morphology,default_rng(47) draw 144,-0.034371,-0.034371628672788423,6.29e-07
+S5A,30,y: flow-derived non-blast fraction,default_rng(47) draw 144; Rj + difference,0.413726,0.4137263713272116,-3.71e-07
+S5B,30,x: mean of the two,default_rng(47) draw 144; (Rj + flow) / 2,0.430913,0.4309121856636058,8.14e-07
+S5B,31,y: flow minus morphology,default_rng(47) draw 145,-0.138557,-0.138556944094756,-5.59e-08
+S5A,31,y: flow-derived non-blast fraction,default_rng(47) draw 145; Rj + difference,0.488550,0.488550055905244,-5.59e-08
+S5B,31,x: mean of the two,default_rng(47) draw 145; (Rj + flow) / 2,0.557829,0.5578285279526219,4.72e-07
+S5B,32,y: flow minus morphology,default_rng(47) draw 146,0.065194,0.06519397460281143,2.54e-08
+S5A,32,y: flow-derived non-blast fraction,default_rng(47) draw 146; Rj + difference,0.244136,0.24413597460281142,2.54e-08
+S5B,32,x: mean of the two,default_rng(47) draw 146; (Rj + flow) / 2,0.211540,0.2115389873014057,1.01e-06
+S5B,33,y: flow minus morphology,default_rng(47) draw 147,0.028523,0.0285234074308377,-4.07e-07
+S5A,33,y: flow-derived non-blast fraction,default_rng(47) draw 147; Rj + difference,0.870107,0.8701074074308377,-4.07e-07
+S5B,33,x: mean of the two,default_rng(47) draw 147; (Rj + flow) / 2,0.855846,0.8558457037154188,2.96e-07
+S5B,34,y: flow minus morphology,default_rng(47) draw 148,-0.207538,-0.2075376699772002,-3.30e-07
+S5A,34,y: flow-derived non-blast fraction,default_rng(47) draw 148; Rj + difference,0.404847,0.40484733002279977,-3.30e-07
+S5B,34,x: mean of the two,default_rng(47) draw 148; (Rj + flow) / 2,0.508617,0.5086161650113998,8.35e-07
+S5B,35,y: flow minus morphology,default_rng(47) draw 149,0.166885,0.16688480979043108,1.90e-07
+S5A,35,y: flow-derived non-blast fraction,default_rng(47) draw 149; Rj + difference,0.438997,0.4389968097904311,1.90e-07
+S5B,35,x: mean of the two,default_rng(47) draw 149; (Rj + flow) / 2,0.355555,0.35555440489521556,5.95e-07
+S5B,36,y: flow minus morphology,default_rng(47) draw 150,0.155224,0.15522435435860915,-3.54e-07
+S5A,36,y: flow-derived non-blast fraction,default_rng(47) draw 150; Rj + difference,0.976183,0.9761833543586091,-3.54e-07
+S5B,36,x: mean of the two,default_rng(47) draw 150; (Rj + flow) / 2,0.898572,0.8985711771793046,8.23e-07
+S5B,37,y: flow minus morphology,default_rng(47) draw 151,0.055358,0.05535747855461304,5.21e-07
+S5A,37,y: flow-derived non-blast fraction,default_rng(47) draw 151; Rj + difference,0.614190,0.6141904785546131,-4.79e-07
+S5B,37,x: mean of the two,default_rng(47) draw 151; (Rj + flow) / 2,0.586512,0.5865117392773065,2.61e-07
+S5B,38,y: flow minus morphology,default_rng(47) draw 152,0.051259,0.05125946366345635,-4.64e-07
+S5A,38,y: flow-derived non-blast fraction,default_rng(47) draw 152; Rj + difference,0.663488,0.6634874636634563,5.36e-07
+S5B,38,x: mean of the two,default_rng(47) draw 152; (Rj + flow) / 2,0.637859,0.6378577318317282,1.27e-06
+S5B,39,y: flow minus morphology,default_rng(47) draw 153,0.041428,0.041427907606948366,9.24e-08
+S5A,39,y: flow-derived non-blast fraction,default_rng(47) draw 153; Rj + difference,0.720761,0.7207609076069483,9.24e-08
+S5B,39,x: mean of the two,default_rng(47) draw 153; (Rj + flow) / 2,0.700048,0.7000469538034741,1.05e-06
+S5B,40,y: flow minus morphology,default_rng(47) draw 154,0.021048,0.021048260502877336,-2.61e-07
+S5A,40,y: flow-derived non-blast fraction,default_rng(47) draw 154; Rj + difference,0.475338,0.47533826050287736,-2.61e-07
+S5B,40,x: mean of the two,default_rng(47) draw 154; (Rj + flow) / 2,0.464814,0.4648141302514387,-1.30e-07
+S5B,41,y: flow minus morphology,default_rng(47) draw 155,0.067642,0.06764247730626827,-4.77e-07
+S5A,41,y: flow-derived non-blast fraction,default_rng(47) draw 155; Rj + difference,0.604459,0.6044584773062682,5.23e-07
+S5B,41,x: mean of the two,default_rng(47) draw 155; (Rj + flow) / 2,0.570638,0.5706372386531341,7.61e-07
+S5B,42,y: flow minus morphology,default_rng(47) draw 156,-0.115464,-0.11546444809141765,4.48e-07
+S5A,42,y: flow-derived non-blast fraction,default_rng(47) draw 156; Rj + difference,0.605373,0.6053725519085823,4.48e-07
+S5B,42,x: mean of the two,default_rng(47) draw 156; (Rj + flow) / 2,0.663106,0.6631047759542912,1.22e-06
+S5B,43,y: flow minus morphology,default_rng(47) draw 157,0.008127,0.008127197519907176,-1.98e-07
+S5A,43,y: flow-derived non-blast fraction,default_rng(47) draw 157; Rj + difference,0.176744,0.17674419751990716,-1.98e-07
+S5B,43,x: mean of the two,default_rng(47) draw 157; (Rj + flow) / 2,0.172681,0.17268059875995356,4.01e-07
+S5B,44,y: flow minus morphology,default_rng(47) draw 158,-0.004752,-0.004751659448291534,-3.41e-07
+S5A,44,y: flow-derived non-blast fraction,default_rng(47) draw 158; Rj + difference,0.327934,0.32793434055170845,-3.41e-07
+S5B,44,x: mean of the two,default_rng(47) draw 158; (Rj + flow) / 2,0.330310,0.3303101702758542,-1.70e-07
+S5B,45,y: flow minus morphology,default_rng(47) draw 159,0.125139,0.12513895890801258,4.11e-08
+S5A,45,y: flow-derived non-blast fraction,default_rng(47) draw 159; Rj + difference,0.445214,0.4452139589080126,4.11e-08
+S5B,45,x: mean of the two,default_rng(47) draw 159; (Rj + flow) / 2,0.382645,0.38264447945400626,5.21e-07
+S5B,46,y: flow minus morphology,default_rng(47) draw 160,0.072108,0.07210796891302476,3.11e-08
+S5A,46,y: flow-derived non-blast fraction,default_rng(47) draw 160; Rj + difference,0.214400,0.21439996891302476,3.11e-08
+S5B,46,x: mean of the two,default_rng(47) draw 160; (Rj + flow) / 2,0.178346,0.1783459844565124,1.55e-08
+S5B,47,y: flow minus morphology,default_rng(47) draw 161,0.017512,0.017511855540863985,1.44e-07
+S5A,47,y: flow-derived non-blast fraction,default_rng(47) draw 161; Rj + difference,0.494385,0.494384855540864,1.44e-07
+S5B,47,x: mean of the two,default_rng(47) draw 161; (Rj + flow) / 2,0.485629,0.485628927770432,7.22e-08
+S5B,48,y: flow minus morphology,default_rng(47) draw 162,0.017644,0.017643992845692846,7.15e-09
+S5A,48,y: flow-derived non-blast fraction,default_rng(47) draw 162; Rj + difference,0.298356,0.29835599284569286,7.15e-09
+S5B,48,x: mean of the two,default_rng(47) draw 162; (Rj + flow) / 2,0.289535,0.28953399642284644,1.00e-06
+S5B,49,y: flow minus morphology,default_rng(47) draw 163,0.234231,0.23423150755928301,-5.08e-07
+S5A,49,y: flow-derived non-blast fraction,default_rng(47) draw 163; Rj + difference,0.546620,0.546619507559283,4.92e-07
+S5B,49,x: mean of the two,default_rng(47) draw 163; (Rj + flow) / 2,0.429504,0.4295037537796415,2.46e-07
+S5B,50,y: flow minus morphology,default_rng(47) draw 164,0.083634,0.08363393118221979,6.88e-08
+S5A,50,y: flow-derived non-blast fraction,default_rng(47) draw 164; Rj + difference,0.392515,0.3925149311822198,6.88e-08
+S5B,50,x: mean of the two,default_rng(47) draw 164; (Rj + flow) / 2,0.350698,0.3506979655911099,3.44e-08
+S5B,51,y: flow minus morphology,default_rng(47) draw 165,0.029586,0.029586285283222158,-2.85e-07
+S5A,51,y: flow-derived non-blast fraction,default_rng(47) draw 165; Rj + difference,0.595719,0.5957182852832221,7.15e-07
+S5B,51,x: mean of the two,default_rng(47) draw 165; (Rj + flow) / 2,0.580926,0.5809251426416111,8.57e-07
+S5B,52,y: flow minus morphology,default_rng(47) draw 166,-0.276761,-0.276761334572006,3.35e-07
+S5A,52,y: flow-derived non-blast fraction,default_rng(47) draw 166; Rj + difference,0.143776,0.14377566542799397,3.35e-07
+S5B,52,x: mean of the two,default_rng(47) draw 166; (Rj + flow) / 2,0.282157,0.282156332713997,6.67e-07
+S5B,53,y: flow minus morphology,default_rng(47) draw 167,0.093985,0.09398529486021157,-2.95e-07
+S5A,53,y: flow-derived non-blast fraction,default_rng(47) draw 167; Rj + difference,0.808843,0.8088422948602115,7.05e-07
+S5B,53,x: mean of the two,default_rng(47) draw 167; (Rj + flow) / 2,0.761850,0.7618496474301057,3.53e-07
+S5B,54,y: flow minus morphology,default_rng(47) draw 168,-0.122948,-0.1229481966485487,1.97e-07
+S5A,54,y: flow-derived non-blast fraction,default_rng(47) draw 168; Rj + difference,0.222977,0.2229758033514513,1.20e-06
+S5B,54,x: mean of the two,default_rng(47) draw 168; (Rj + flow) / 2,0.284451,0.28444990167572565,1.10e-06
+S5B,55,y: flow minus morphology,default_rng(47) draw 169,0.092850,0.09284961144392978,3.89e-07
+S5A,55,y: flow-derived non-blast fraction,default_rng(47) draw 169; Rj + difference,0.685296,0.6852946114439298,1.39e-06
+S5B,55,x: mean of the two,default_rng(47) draw 169; (Rj + flow) / 2,0.638871,0.6388698057219648,1.19e-06
+S5B,56,y: flow minus morphology,default_rng(47) draw 170,0.133505,0.1335051598451522,-1.60e-07
+S5A,56,y: flow-derived non-blast fraction,default_rng(47) draw 170; Rj + difference,0.864090,0.8640901598451523,-1.60e-07
+S5B,56,x: mean of the two,default_rng(47) draw 170; (Rj + flow) / 2,0.797338,0.7973375799225761,4.20e-07
+S5B,57,y: flow minus morphology,default_rng(47) draw 171,-0.326615,-0.3266151806528518,1.81e-07
+S5A,57,y: flow-derived non-blast fraction,default_rng(47) draw 171; Rj + difference,0.019729,0.019727819347148234,1.18e-06
+S5B,57,x: mean of the two,default_rng(47) draw 171; (Rj + flow) / 2,0.183036,0.18303540967357412,5.90e-07
+S5B,58,y: flow minus morphology,default_rng(47) draw 172,0.100734,0.10073412164469236,-1.22e-07
+S5A,58,y: flow-derived non-blast fraction,default_rng(47) draw 172; Rj + difference,0.469716,0.46971612164469234,-1.22e-07
+S5B,58,x: mean of the two,default_rng(47) draw 172; (Rj + flow) / 2,0.419349,0.41934906082234613,-6.08e-08
+S5B,59,y: flow minus morphology,default_rng(47) draw 173,0.286015,0.2860153401079955,-3.40e-07
+S5A,59,y: flow-derived non-blast fraction,default_rng(47) draw 173; Rj + difference,0.638089,0.6380883401079955,6.60e-07
+S5B,59,x: mean of the two,default_rng(47) draw 173; (Rj + flow) / 2,0.495081,0.4950806700539978,3.30e-07
+S5B,60,y: flow minus morphology,default_rng(47) draw 174,0.004844,0.004844388917996323,-3.89e-07
+S5A,60,y: flow-derived non-blast fraction,default_rng(47) draw 174; Rj + difference,0.594907,0.5949063889179963,6.11e-07
+S5B,60,x: mean of the two,default_rng(47) draw 174; (Rj + flow) / 2,0.592485,0.5924841944589981,8.06e-07
+S5B,61,y: flow minus morphology,default_rng(47) draw 175,0.248075,0.24807468807948907,3.12e-07
+S5A,61,y: flow-derived non-blast fraction,default_rng(47) draw 175; Rj + difference,0.748832,0.748830688079489,1.31e-06
+S5B,61,x: mean of the two,default_rng(47) draw 175; (Rj + flow) / 2,0.624794,0.6247933440397445,6.56e-07
+S5B,62,y: flow minus morphology,default_rng(47) draw 176,-0.139364,-0.13936395722020858,-4.28e-08
+S5A,62,y: flow-derived non-blast fraction,default_rng(47) draw 176; Rj + difference,0.154015,0.15401504277979142,-4.28e-08
+S5B,62,x: mean of the two,default_rng(47) draw 176; (Rj + flow) / 2,0.223698,0.22369702138989572,9.79e-07
+S5B,63,y: flow minus morphology,default_rng(47) draw 177,-0.095710,-0.09571008025238592,8.03e-08
+S5A,63,y: flow-derived non-blast fraction,default_rng(47) draw 177; Rj + difference,0.335595,0.3355949197476141,8.03e-08
+S5B,63,x: mean of the two,default_rng(47) draw 177; (Rj + flow) / 2,0.383451,0.38344995987380703,1.04e-06
+S5B,64,y: flow minus morphology,default_rng(47) draw 178,0.096019,0.09601830492629049,6.95e-07
+S5A,64,y: flow-derived non-blast fraction,default_rng(47) draw 178; Rj + difference,0.399516,0.3995153049262905,6.95e-07
+S5B,64,x: mean of the two,default_rng(47) draw 178; (Rj + flow) / 2,0.351507,0.35150615246314526,8.48e-07
+S5B,65,y: flow minus morphology,default_rng(47) draw 179,-0.077886,-0.07788624561870688,2.46e-07
+S5A,65,y: flow-derived non-blast fraction,default_rng(47) draw 179; Rj + difference,0.422701,0.4226997543812931,1.25e-06
+S5B,65,x: mean of the two,default_rng(47) draw 179; (Rj + flow) / 2,0.461644,0.46164287719064656,1.12e-06
+S5B,66,y: flow minus morphology,default_rng(47) draw 180,0.234698,0.23469741912098024,5.81e-07
+S5A,66,y: flow-derived non-blast fraction,default_rng(47) draw 180; Rj + difference,0.580805,0.5808044191209802,5.81e-07
+S5B,66,x: mean of the two,default_rng(47) draw 180; (Rj + flow) / 2,0.463456,0.4634557095604901,2.90e-07
+S5B,67,y: flow minus morphology,default_rng(47) draw 181,0.184584,0.18458297953239589,1.02e-06
+S5A,67,y: flow-derived non-blast fraction,default_rng(47) draw 181; Rj + difference,0.675291,0.6752899795323959,1.02e-06
+S5B,67,x: mean of the two,default_rng(47) draw 181; (Rj + flow) / 2,0.583000,0.582998489766198,1.51e-06
+S5B,68,y: flow minus morphology,default_rng(47) draw 182,-0.061656,-0.06165661523916394,6.15e-07
+S5A,68,y: flow-derived non-blast fraction,default_rng(47) draw 182; Rj + difference,0.396978,0.39697738476083605,6.15e-07
+S5B,68,x: mean of the two,default_rng(47) draw 182; (Rj + flow) / 2,0.427807,0.427805692380418,1.31e-06
+S5B,69,y: flow minus morphology,default_rng(47) draw 183,0.084689,0.08468886163626049,1.38e-07
+S5A,69,y: flow-derived non-blast fraction,default_rng(47) draw 183; Rj + difference,0.332368,0.3323668616362605,1.14e-06
+S5B,69,x: mean of the two,default_rng(47) draw 183; (Rj + flow) / 2,0.290023,0.2900224308181303,5.69e-07
+S5B,70,y: flow minus morphology,default_rng(47) draw 184,0.180808,0.1808071112142809,8.89e-07
+S5A,70,y: flow-derived non-blast fraction,default_rng(47) draw 184; Rj + difference,0.431949,0.4319481112142809,8.89e-07
+S5B,70,x: mean of the two,default_rng(47) draw 184; (Rj + flow) / 2,0.341545,0.3415445556071405,4.44e-07
+S5B,71,y: flow minus morphology,default_rng(47) draw 185,0.135562,0.13556097733444228,1.02e-06
+S5A,71,y: flow-derived non-blast fraction,default_rng(47) draw 185; Rj + difference,0.826597,0.8265959773344422,1.02e-06
+S5B,71,x: mean of the two,default_rng(47) draw 185; (Rj + flow) / 2,0.758817,0.7588154886672211,1.51e-06
+S5B,72,y: flow minus morphology,default_rng(47) draw 186,0.164113,0.16411257243045219,4.28e-07
+S5A,72,y: flow-derived non-blast fraction,default_rng(47) draw 186; Rj + difference,0.594344,0.5943425724304522,1.43e-06
+S5B,72,x: mean of the two,default_rng(47) draw 186; (Rj + flow) / 2,0.512287,0.5122862862152261,7.14e-07
+S5B,73,y: flow minus morphology,default_rng(47) draw 187,0.012159,0.01215829240449301,7.08e-07
+S5A,73,y: flow-derived non-blast fraction,default_rng(47) draw 187; Rj + difference,0.451507,0.451506292404493,7.08e-07
+S5B,73,x: mean of the two,default_rng(47) draw 187; (Rj + flow) / 2,0.445428,0.44542714620224655,8.54e-07
+S5B,74,y: flow minus morphology,default_rng(47) draw 188,-0.042103,-0.042103950701913306,9.51e-07
+S5A,74,y: flow-derived non-blast fraction,default_rng(47) draw 188; Rj + difference,0.633279,0.6332780492980867,9.51e-07
+S5B,74,x: mean of the two,default_rng(47) draw 188; (Rj + flow) / 2,0.654331,0.6543300246490433,9.75e-07
+S5B,75,y: flow minus morphology,default_rng(47) draw 189,0.124237,0.12423614604821387,8.54e-07
+S5A,75,y: flow-derived non-blast fraction,default_rng(47) draw 189; Rj + difference,0.563049,0.5630481460482138,8.54e-07
+S5B,75,x: mean of the two,default_rng(47) draw 189; (Rj + flow) / 2,0.500931,0.5009300730241069,9.27e-07
+S5B,76,y: flow minus morphology,default_rng(47) draw 190 (flow held at 0.01),-0.052762,-0.052763,1.00e-06
+S5A,76,y: flow-derived non-blast fraction,default_rng(47) draw 190 (flow held at 0.01); Rj + difference,0.010001,0.01,1.00e-06
+S5B,76,x: mean of the two,default_rng(47) draw 190 (flow held at 0.01); (Rj + flow) / 2,0.036382,0.0363815,5.00e-07
+S5B,77,y: flow minus morphology,default_rng(47) draw 191,0.050314,0.05031376020369449,2.40e-07
+S5A,77,y: flow-derived non-blast fraction,default_rng(47) draw 191; Rj + difference,0.644045,0.6440437602036945,1.24e-06
+S5B,77,x: mean of the two,default_rng(47) draw 191; (Rj + flow) / 2,0.618888,0.6188868801018472,1.12e-06
+S5B,78,y: flow minus morphology,default_rng(47) draw 192,0.114983,0.11498281374950192,1.86e-07
+S5A,78,y: flow-derived non-blast fraction,default_rng(47) draw 192; Rj + difference,0.622703,0.622701813749502,1.19e-06
+S5B,78,x: mean of the two,default_rng(47) draw 192; (Rj + flow) / 2,0.565212,0.565210406874751,1.59e-06
+S5B,79,y: flow minus morphology,default_rng(47) draw 193,-0.074729,-0.07472986406308535,8.64e-07
+S5A,79,y: flow-derived non-blast fraction,default_rng(47) draw 193; Rj + difference,0.307946,0.30794513593691464,8.64e-07
+S5B,79,x: mean of the two,default_rng(47) draw 193; (Rj + flow) / 2,0.345311,0.3453100679684573,9.32e-07
+S5B,80,y: flow minus morphology,default_rng(47) draw 194,-0.035306,-0.03530650597029206,5.06e-07
+S5A,80,y: flow-derived non-blast fraction,default_rng(47) draw 194; Rj + difference,0.538197,0.5381954940297079,1.51e-06
+S5B,80,x: mean of the two,default_rng(47) draw 194; (Rj + flow) / 2,0.555850,0.5558487470148539,1.25e-06
+S5B,81,y: flow minus morphology,default_rng(47) draw 195,0.216469,0.21646821673212724,7.83e-07
+S5A,81,y: flow-derived non-blast fraction,default_rng(47) draw 195; Rj + difference,0.754563,0.7545622167321272,7.83e-07
+S5B,81,x: mean of the two,default_rng(47) draw 195; (Rj + flow) / 2,0.646329,0.6463281083660636,8.92e-07
+S5B,82,y: flow minus morphology,default_rng(47) draw 196,-0.067954,-0.0679545325759282,5.33e-07
+S5A,82,y: flow-derived non-blast fraction,default_rng(47) draw 196; Rj + difference,0.295731,0.2957304674240718,5.33e-07
+S5B,82,x: mean of the two,default_rng(47) draw 196; (Rj + flow) / 2,0.329709,0.3297077337120359,1.27e-06
+S5B,83,y: flow minus morphology,default_rng(47) draw 197,0.038080,0.03807876001977162,1.24e-06
+S5A,83,y: flow-derived non-blast fraction,default_rng(47) draw 197; Rj + difference,0.268138,0.26813776001977163,2.40e-07
+S5B,83,x: mean of the two,default_rng(47) draw 197; (Rj + flow) / 2,0.249099,0.24909838000988582,6.20e-07
+S5B,84,y: flow minus morphology,default_rng(47) draw 198,0.034670,0.034669515561916,4.84e-07
+S5A,84,y: flow-derived non-blast fraction,default_rng(47) draw 198; Rj + difference,0.170565,0.17056451556191599,4.84e-07
+S5B,84,x: mean of the two,default_rng(47) draw 198; (Rj + flow) / 2,0.153231,0.153229757780958,1.24e-06
+S5B,85,y: flow minus morphology,default_rng(47) draw 199,0.086260,0.08625969636583919,3.04e-07
+S5A,85,y: flow-derived non-blast fraction,default_rng(47) draw 199; Rj + difference,0.496611,0.4966106963658392,3.04e-07
+S5B,85,x: mean of the two,default_rng(47) draw 199; (Rj + flow) / 2,0.453481,0.4534808481829196,1.52e-07
+S5B,86,y: flow minus morphology,default_rng(47) draw 200,-0.057350,-0.057350566581168605,5.67e-07
+S5A,86,y: flow-derived non-blast fraction,default_rng(47) draw 200; Rj + difference,0.219728,0.21972743341883139,5.67e-07
+S5B,86,x: mean of the two,default_rng(47) draw 200; (Rj + flow) / 2,0.248404,0.2484027167094157,1.28e-06
+S5B,87,y: flow minus morphology,default_rng(47) draw 201,0.087230,0.08722920795543188,7.92e-07
+S5A,87,y: flow-derived non-blast fraction,default_rng(47) draw 201; Rj + difference,0.652234,0.6522332079554318,7.92e-07
+S5B,87,x: mean of the two,default_rng(47) draw 201; (Rj + flow) / 2,0.608619,0.6086186039777159,3.96e-07
+S5B,88,y: flow minus morphology,default_rng(47) draw 202,-0.135118,-0.13511857186076065,5.72e-07
+S5A,88,y: flow-derived non-blast fraction,default_rng(47) draw 202; Rj + difference,0.318394,0.3183934281392394,5.72e-07
+S5B,88,x: mean of the two,default_rng(47) draw 202; (Rj + flow) / 2,0.385954,0.38595271406961973,1.29e-06
+S5B,89,y: flow minus morphology,default_rng(47) draw 203 (flow held at 0.01),-0.150758,-0.150759,1.00e-06
+S5A,89,y: flow-derived non-blast fraction,default_rng(47) draw 203 (flow held at 0.01); Rj + difference,0.010001,0.01,1.00e-06
+S5B,89,x: mean of the two,default_rng(47) draw 203 (flow held at 0.01); (Rj + flow) / 2,0.085380,0.08537950000000001,5.00e-07
+S5B,90,y: flow minus morphology,default_rng(47) draw 204,0.333311,0.33331028109664307,7.19e-07
+S5A,90,y: flow-derived non-blast fraction,default_rng(47) draw 204; Rj + difference,0.405689,0.40568928109664304,-2.81e-07
+S5B,90,x: mean of the two,default_rng(47) draw 204; (Rj + flow) / 2,0.239034,0.2390341405483215,-1.41e-07
+S5B,91,y: flow minus morphology,default_rng(47) draw 205,0.270389,0.27038825241025105,7.48e-07
+S5A,91,y: flow-derived non-blast fraction,default_rng(47) draw 205; Rj + difference,0.707934,0.7079332524102511,7.48e-07
+S5B,91,x: mean of the two,default_rng(47) draw 205; (Rj + flow) / 2,0.572740,0.5727391262051256,8.74e-07
+S5B,92,y: flow minus morphology,default_rng(47) draw 206,-0.166450,-0.16645044762040556,4.48e-07
+S5A,92,y: flow-derived non-blast fraction,default_rng(47) draw 206; Rj + difference,0.171414,0.17141355237959444,4.48e-07
+S5B,92,x: mean of the two,default_rng(47) draw 206; (Rj + flow) / 2,0.254640,0.25463877618979724,1.22e-06
+S5B,93,y: flow minus morphology,default_rng(47) draw 207,0.007669,0.007668342470487088,6.58e-07
+S5A,93,y: flow-derived non-blast fraction,default_rng(47) draw 207; Rj + difference,0.310558,0.3105573424704871,6.58e-07
+S5B,93,x: mean of the two,default_rng(47) draw 207; (Rj + flow) / 2,0.306724,0.30672317123524356,8.29e-07
+S5B,94,y: flow minus morphology,default_rng(47) draw 208,-0.071233,-0.0712338759409128,8.76e-07
+S5A,94,y: flow-derived non-blast fraction,default_rng(47) draw 208; Rj + difference,0.449241,0.4492411240590872,-1.24e-07
+S5B,94,x: mean of the two,default_rng(47) draw 208; (Rj + flow) / 2,0.484858,0.4848580620295436,-6.20e-08
+S5B,95,y: flow minus morphology,default_rng(47) draw 209,0.026159,0.026158429103994685,5.71e-07
+S5A,95,y: flow-derived non-blast fraction,default_rng(47) draw 209; Rj + difference,0.547533,0.5475324291039947,5.71e-07
+S5B,95,x: mean of the two,default_rng(47) draw 209; (Rj + flow) / 2,0.534454,0.5344532145519973,7.85e-07
+S5B,96,y: flow minus morphology,default_rng(47) draw 210,0.052168,0.05216687986096724,1.12e-06
+S5A,96,y: flow-derived non-blast fraction,default_rng(47) draw 210; Rj + difference,0.162675,0.16267487986096724,1.20e-07
+S5B,96,x: mean of the two,default_rng(47) draw 210; (Rj + flow) / 2,0.136592,0.13659143993048362,5.60e-07
+S5B,97,y: flow minus morphology,default_rng(47) draw 211,-0.024677,-0.02467760769065408,6.08e-07
+S5A,97,y: flow-derived non-blast fraction,default_rng(47) draw 211; Rj + difference,0.623688,0.6236873923093459,6.08e-07
+S5B,97,x: mean of the two,default_rng(47) draw 211; (Rj + flow) / 2,0.636027,0.6360261961546729,8.04e-07
+S5B,98,y: flow minus morphology,default_rng(47) draw 212,0.218275,0.21827399820891003,1.00e-06
+S5A,98,y: flow-derived non-blast fraction,default_rng(47) draw 212; Rj + difference,0.835909,0.8359089982089101,1.79e-09
+S5B,98,x: mean of the two,default_rng(47) draw 212; (Rj + flow) / 2,0.726773,0.726771999104455,1.00e-06
+S5B,99,y: flow minus morphology,default_rng(47) draw 213,-0.099370,-0.09937081637075729,8.16e-07
+S5A,99,y: flow-derived non-blast fraction,default_rng(47) draw 213; Rj + difference,0.414283,0.41428218362924274,8.16e-07
+S5B,99,x: mean of the two,default_rng(47) draw 213; (Rj + flow) / 2,0.463969,0.4639675918146214,1.41e-06
+S5B,100,y: flow minus morphology,default_rng(47) draw 214,-0.145995,-0.145996270022876,1.27e-06
+S5A,100,y: flow-derived non-blast fraction,default_rng(47) draw 214; Rj + difference,0.075831,0.075830729977124,2.70e-07
+S5B,100,x: mean of the two,default_rng(47) draw 214; (Rj + flow) / 2,0.148830,0.14882886498856202,1.14e-06
+S5B,101,y: flow minus morphology,default_rng(47) draw 215,0.053367,0.05336663378607043,3.66e-07
+S5A,101,y: flow-derived non-blast fraction,default_rng(47) draw 215; Rj + difference,0.613733,0.6137326337860705,3.66e-07
+S5B,101,x: mean of the two,default_rng(47) draw 215; (Rj + flow) / 2,0.587050,0.5870493168930353,6.83e-07
+S5B,102,y: flow minus morphology,default_rng(47) draw 216,0.195380,0.1953790238778658,9.76e-07
+S5A,102,y: flow-derived non-blast fraction,default_rng(47) draw 216; Rj + difference,0.366501,0.3665000238778658,9.76e-07
+S5B,102,x: mean of the two,default_rng(47) draw 216; (Rj + flow) / 2,0.268811,0.2688105119389329,4.88e-07
+S5B,103,y: flow minus morphology,default_rng(47) draw 217,-0.336602,-0.3366027362592606,7.36e-07
+S5A,103,y: flow-derived non-blast fraction,default_rng(47) draw 217; Rj + difference,0.225157,0.22515626374073938,7.36e-07
+S5B,103,x: mean of the two,default_rng(47) draw 217; (Rj + flow) / 2,0.393459,0.3934576318703697,1.37e-06
+S5B,104,y: flow minus morphology,default_rng(47) draw 218,0.112468,0.11246749339391648,5.07e-07
+S5A,104,y: flow-derived non-blast fraction,default_rng(47) draw 218; Rj + difference,0.456589,0.4565884933939165,5.07e-07
+S5B,104,x: mean of the two,default_rng(47) draw 218; (Rj + flow) / 2,0.400356,0.40035474669695825,1.25e-06
+S5B,105,y: flow minus morphology,default_rng(47) draw 219,0.038006,0.03800539651627055,6.03e-07
+S5A,105,y: flow-derived non-blast fraction,default_rng(47) draw 219; Rj + difference,0.751737,0.7517363965162706,6.03e-07
+S5B,105,x: mean of the two,default_rng(47) draw 219; (Rj + flow) / 2,0.732735,0.7327336982581353,1.30e-06
+S5B,106,y: flow minus morphology,default_rng(47) draw 220,0.133206,0.1332049077320847,1.09e-06
+S5A,106,y: flow-derived non-blast fraction,default_rng(47) draw 220; Rj + difference,0.753050,0.7530499077320847,9.23e-08
+S5B,106,x: mean of the two,default_rng(47) draw 220; (Rj + flow) / 2,0.686448,0.6864474538660423,5.46e-07
+S5B,107,y: flow minus morphology,default_rng(47) draw 221,0.170651,0.17065047500995345,5.25e-07
+S5A,107,y: flow-derived non-blast fraction,default_rng(47) draw 221; Rj + difference,0.300130,0.30012947500995346,5.25e-07
+S5B,107,x: mean of the two,default_rng(47) draw 221; (Rj + flow) / 2,0.214805,0.21480423750497674,7.62e-07
+S5B,108,y: flow minus morphology,default_rng(47) draw 222,-0.037098,-0.03709867249356846,6.72e-07
+S5A,108,y: flow-derived non-blast fraction,default_rng(47) draw 222; Rj + difference,0.366944,0.3669443275064315,-3.28e-07
+S5B,108,x: mean of the two,default_rng(47) draw 222; (Rj + flow) / 2,0.385494,0.38549366375321575,3.36e-07
+S5B,109,y: flow minus morphology,default_rng(47) draw 223,0.148872,0.14887100635031614,9.94e-07
+S5A,109,y: flow-derived non-blast fraction,default_rng(47) draw 223; Rj + difference,0.746230,0.7462290063503161,9.94e-07
+S5B,109,x: mean of the two,default_rng(47) draw 223; (Rj + flow) / 2,0.671794,0.6717935031751581,4.97e-07
+S5B,110,y: flow minus morphology,default_rng(47) draw 224,0.048712,0.04871098415387398,1.02e-06
+S5A,110,y: flow-derived non-blast fraction,default_rng(47) draw 224; Rj + difference,0.625575,0.625574984153874,1.58e-08
+S5B,110,x: mean of the two,default_rng(47) draw 224; (Rj + flow) / 2,0.601220,0.601219492076937,5.08e-07
+S5B,111,y: flow minus morphology,default_rng(47) draw 225,0.021019,0.021018049596452926,9.50e-07
+S5A,111,y: flow-derived non-blast fraction,default_rng(47) draw 225; Rj + difference,0.650092,0.650092049596453,-4.96e-08
+S5B,111,x: mean of the two,default_rng(47) draw 225; (Rj + flow) / 2,0.639584,0.6395830247982265,9.75e-07
+S5B,112,y: flow minus morphology,default_rng(47) draw 226,-0.045678,-0.0456788603646365,8.60e-07
+S5A,112,y: flow-derived non-blast fraction,default_rng(47) draw 226; Rj + difference,0.230898,0.23089713963536349,8.60e-07
+S5B,112,x: mean of the two,default_rng(47) draw 226; (Rj + flow) / 2,0.253738,0.2537365698176817,1.43e-06
+S5B,113,y: flow minus morphology,default_rng(47) draw 227,-0.088570,-0.08857087611176045,8.76e-07
+S5A,113,y: flow-derived non-blast fraction,default_rng(47) draw 227; Rj + difference,0.259053,0.25905312388823953,-1.24e-07
+S5B,113,x: mean of the two,default_rng(47) draw 227; (Rj + flow) / 2,0.303339,0.3033385619441198,4.38e-07
+S5B,114,y: flow minus morphology,default_rng(47) draw 228,0.226056,0.2260554368210905,5.63e-07
+S5A,114,y: flow-derived non-blast fraction,default_rng(47) draw 228; Rj + difference,0.385367,0.3853664368210905,5.63e-07
+S5B,114,x: mean of the two,default_rng(47) draw 228; (Rj + flow) / 2,0.272339,0.27233871841054524,2.82e-07
+S5B,115,y: flow minus morphology,default_rng(47) draw 229,-0.068047,-0.06804822804796562,1.23e-06
+S5A,115,y: flow-derived non-blast fraction,default_rng(47) draw 229; Rj + difference,0.522606,0.5226067719520344,-7.72e-07
+S5B,115,x: mean of the two,default_rng(47) draw 229; (Rj + flow) / 2,0.556631,0.5566308859760172,1.14e-07
+S5B,116,y: flow minus morphology,default_rng(47) draw 230,0.005969,0.005968011088067882,9.89e-07
+S5A,116,y: flow-derived non-blast fraction,default_rng(47) draw 230; Rj + difference,0.548637,0.5486370110880678,-1.11e-08
+S5B,116,x: mean of the two,default_rng(47) draw 230; (Rj + flow) / 2,0.545653,0.5456530055440338,-5.54e-09
+S5B,117,y: flow minus morphology,default_rng(47) draw 231,0.104586,0.10458541197601856,5.88e-07
+S5A,117,y: flow-derived non-blast fraction,default_rng(47) draw 231; Rj + difference,0.813184,0.8131834119760185,5.88e-07
+S5B,117,x: mean of the two,default_rng(47) draw 231; (Rj + flow) / 2,0.760892,0.7608907059880092,1.29e-06
+S5B,118,y: flow minus morphology,default_rng(47) draw 232,-0.151038,-0.15103935721310485,1.36e-06
+S5A,118,y: flow-derived non-blast fraction,default_rng(47) draw 232; Rj + difference,0.386744,0.38674364278689516,3.57e-07
+S5B,118,x: mean of the two,default_rng(47) draw 232; (Rj + flow) / 2,0.462264,0.4622633213934476,6.79e-07
